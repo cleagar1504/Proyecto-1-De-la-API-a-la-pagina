@@ -7,12 +7,18 @@
 - La documentación correspondiente a esta API se encuentra en el siguiente repositorio: https://rickandmortyapi.com/documentation
 - Esta API es de **código abierto** y utiliza una **licencia BSD**.
 - Para este proyecto he realizado las siguientes peticiones, cuyos json se encuentran en la carpeta `datos/`:
-    - [character_1.json](./datos/character_1.json): https://rickandmortyapi.com/api/character/1
-    - [character_2.json](./datos/character_2.json): https://rickandmortyapi.com/api/character/2
-    - [episode_1.json](./datos/episode_1.json): https://rickandmortyapi.com/api/episode/1
-    - [episode_2.json](./datos/episode_2.json): https://rickandmortyapi.com/api/episode/2
-    - [location_1.json](./datos/location_1.json): https://rickandmortyapi.com/api/location/1
-    - [location_2.json](./datos/location_2.json): https://rickandmortyapi.com/api/location/2
+    - <a href="./datos/character_1.json" class="enlace-invisible">character_1.json</a>: https://rickandmortyapi.com/api/character/1
+    - <a href="./datos/character_2.json" class="enlace-invisible">character_2.json</a>: https://rickandmortyapi.com/api/character/2
+    - <a href="./datos/character_3.json" class="enlace-invisible">character_3.json</a>: https://rickandmortyapi.com/api/character/3
+    - <a href="./datos/character_4.json" class="enlace-invisible">character_4.json</a>: https://rickandmortyapi.com/api/character/4
+    - <a href="./datos/episode_1.json" class="enlace-invisible">episode_1.json</a>: https://rickandmortyapi.com/api/episode/1
+    - <a href="./datos/episode_2.json" class="enlace-invisible">episode_2.json</a>: https://rickandmortyapi.com/api/episode/2
+    - <a href="./datos/episode_3.json" class="enlace-invisible">episode_3.json</a>: https://rickandmortyapi.com/api/episode/3
+    - <a href="./datos/episode_4.json" class="enlace-invisible">episode_4.json</a>: https://rickandmortyapi.com/api/episode/4
+    - <a href="./datos/location_1.json" class="enlace-invisible">location_1.json</a>: https://rickandmortyapi.com/api/location/1
+    - <a href="./datos/location_2.json" class="enlace-invisible">location_2.json</a>: https://rickandmortyapi.com/api/location/2
+    - <a href="./datos/location_3.json" class="enlace-invisible">location_3.json</a>: https://rickandmortyapi.com/api/location/3
+    - <a href="./datos/location_4.json" class="enlace-invisible">location_4.json</a>: https://rickandmortyapi.com/api/location/4
 
 ## 2) Tabla de campos
 

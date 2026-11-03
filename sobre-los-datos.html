@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformación Markdown a HTML</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Columna Izquierda: Código Markdown Original -->
+    <section>
+        <h3>Markdown (Origen)</h3>
+        <pre><code>## 1) API a utilizar
+
+- He elegido una API de [**Rick and Morty**](https://rickandmortyapi.com), la cual se encuentra en la categoría **Games & Comics** del repositorio Public APIs proporcionado en este proyecto.
+- Esta API la mantiene el usuario de GitHub **Axel Fuhrmann**.
+- La documentación correspondiente a esta API se encuentra en el siguiente repositorio: https://rickandmortyapi.comdocumentation
+- Esta API es de **código abierto** y utiliza una **licencia BSD**.
+- Para este proyecto he realizado las siguientes peticiones, cuyos json se encuentran en la carpeta `datos/`:
+    - &lt;a href="./datos/character_1.json" class="enlace-invisible"&gt;character_1.json&lt;/a&gt;: https://rickandmortyapi.comapi/character/1
+    - &lt;a href="./datos/character_2.json" class="enlace-invisible"&gt;character_2.json&lt;/a&gt;: https://rickandmortyapi.comapi/character/2
+    - &lt;a href="./datos/character_3.json" class="enlace-invisible"&gt;character_3.json&lt;/a&gt;: https://rickandmortyapi.comapi/character/3
+    - &lt;a href="./datos/character_4.json" class="enlace-invisible"&gt;character_4.json&lt;/a&gt;: https://rickandmortyapi.comapi/character/4
+    - &lt;a href="./datos/episode_1.json" class="enlace-invisible"&gt;episode_1.json&lt;/a&gt;: https://rickandmortyapi.comapi/episode/1
+    - &lt;a href="./datos/episode_2.json" class="enlace-invisible"&gt;episode_2.json&lt;/a&gt;: https://rickandmortyapi.comapi/episode/2
+    - &lt;a href="./datos/episode_3.json" class="enlace-invisible"&gt;episode_3.json&lt;/a&gt;: https://rickandmortyapi.comapi/episode/3
+    - &lt;a href="./datos/episode_4.json" class="enlace-invisible"&gt;episode_4.json&lt;/a&gt;: https://rickandmortyapi.comapi/episode/4
+    - &lt;a href="./datos/location_1.json" class="enlace-invisible"&gt;location_1.json&lt;/a&gt;: https://rickandmortyapi.comapi/location/1
+    - &lt;a href="./datos/location_2.json" class="enlace-invisible"&gt;location_2.json&lt;/a&gt;: https://rickandmortyapi.comapi/location/2
+    - &lt;a href="./datos/location_3.json" class="enlace-invisible"&gt;location_3.json&lt;/a&gt;: https://rickandmortyapi.comapi/location/3
+    - &lt;a href="./datos/location_4.json" class="enlace-invisible"&gt;location_4.json&lt;/a&gt;: https://rickandmortyapi.comapi/location/4</code></pre>
+    </section>
+
+    <!-- Columna Derecha: HTML Renderizado -->
+    <article>
+        <h3>Resultado (HTML)</h3>
+        <h2>1) API a utilizar</h2>
+        <ul>
+            <li>He elegido una API de <a href="https://rickandmortyapi.com" target="_blank"><strong>Rick and Morty</strong></a>, la cual se encuentra en la categoría <strong>Games & Comics</strong> del repositorio Public APIs proporcionado en este proyecto.</li>
+            <li>Esta API la mantiene el usuario de GitHub <strong>Axel Fuhrmann</strong>.</li>
+            <li>La documentación correspondiente a esta API se encuentra en el siguiente repositorio: <a href="https://rickandmortyapi.comdocumentation" target="_blank">https://rickandmortyapi.comdocumentation</a></li>
+            <li>Esta API es de <strong>código abierto</strong> y utiliza una <strong>licencia BSD</strong>.</li>
+            <li>Para este proyecto he realizado las siguientes peticiones, cuyos json se encuentran en la carpeta <code>datos/</code>:
+                <ul>
+                    <li><a href="./datos/character_1.json" class="enlace-invisible">character_1.json</a>: <a href="https://rickandmortyapi.comapi/character/1" target="_blank">https://rickandmortyapi.comapi/character/1</a></li>
+                    <li><a href="./datos/character_2.json" class="enlace-invisible">character_2.json</a>: <a href="https://rickandmortyapi.comapi/character/2" target="_blank">https://rickandmortyapi.comapi/character/2</a></li>
+                    <li><a href="./datos/character_3.json" class="enlace-invisible">character_3.json</a>: <a href="https://rickandmortyapi.comapi/character/3" target="_blank">https://rickandmortyapi.comapi/character/3</a></li>
+                    <li><a href="./datos/character_4.json" class="enlace-invisible">character_4.json</a>: <a href="https://rickandmortyapi.comapi/character/4" target="_blank">https://rickandmortyapi.comapi/character/4</a></li>
+                    <li><a href="./datos/episode_1.json" class="enlace-invisible">episode_1.json</a>: <a href="https://rickandmortyapi.comapi/episode/1" target="_blank">https://rickandmortyapi.comapi/episode/1</a></li>
+                    <li><a href="./datos/episode_2.json" class="enlace-invisible">episode_2.json</a>: <a href="https://rickandmortyapi.comapi/episode/2" target="_blank">https://rickandmortyapi.comapi/episode/2</a></li>
+                    <li><a href="./datos/episode_3.json" class="enlace-invisible">episode_3.json</a>: <a href="https://rickandmortyapi.comapi/episode/3" target="_blank">https://rickandmortyapi.comapi/episode/3</a></li>
+                    <li><a href="./datos/episode_4.json" class="enlace-invisible">episode_4.json</a>: <a href="https://rickandmortyapi.comapi/episode/4" target="_blank">https://rickandmortyapi.comapi/episode/4</a></li>
+                    <li><a href="./datos/location_1.json" class="enlace-invisible">location_1.json</a>: <a href="https://rickandmortyapi.comapi/location/1" target="_blank">https://rickandmortyapi.comapi/location/1</a></li>
+                    <li><a href="./datos/location_2.json" class="enlace-invisible">location_2.json</a>: <a href="https://rickandmortyapi.comapi/location/2" target="_blank">https://rickandmortyapi.comapi/location/2</a></li>
+                    <li><a href="./datos/location_3.json" class="enlace-invisible">location_3.json</a>: <a href="https://rickandmortyapi.comapi/location/3" target="_blank">https://rickandmortyapi.comapi/location/3</a></li>
+                    <li><a href="./datos/location_4.json" class="enlace-invisible">location_4.json</a>: <a href="https://rickandmortyapi.comapi/location/4" target="_blank">https://rickandmortyapi.comapi/location/4</a></li>
+                </ul>
+            </li>
+        </ul>
+    </article>
+</body>
+</html>
