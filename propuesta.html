@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>propuesta</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <header style="margin-bottom: 30px;"></header>
+        <main>
+            <form action="">
+                <fieldset>
+                    <legend>
+                        Datos personales
+                    </legend>
+                    <label>
+                        Id: <input type="number" required>
+                    </label>
+                    <label>
+                        Nombre: <input type="text" required>
+                    </label>
+                    <label>
+                        Estado:
+                        <input type="radio" name="estado" value="vivo" checked> Vivo
+                        <input type="radio" name="estado" value="muerto" checked> Muerto
+                        <input type="radio" name="estado" value="desconocido" checked> Desconocido
+                    </label>
+                    <label>
+                        Especie: <input type="text" required>
+                    </label>
+                    <label>
+                        Tipo: <input type="text">
+                    </label>
+                    <label>
+                        Género:
+                        <input type="radio" name="genero" value="masculino" checked> Masculino
+                        <input type="radio" name="genero" value="femenino" checked> Femenino
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        Lugar de origen
+                    </legend>
+                    <input type="text">
+                </fieldset>
+                <fieldset>
+                    <legend>
+                        Última ubicación conocida
+                    </legend>
+                    <input type="text" required>
+                </fieldset>
+                <button type="submit">Enviar</button>
+            </form>
+        </main>
+    </body>
+</html>
