@@ -1,57 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>propuesta</title>
-        <link rel="stylesheet" href="css/styles.css">
+        <title>Proponer un personaje</title>
     </head>
     <body>
-        <header style="margin-bottom: 30px;"></header>
         <main>
-            <form action="">
+            <h1>Proponer un personaje nuevo</h1>
+            <p>Los campos marcados con * son obligatorios.</p>
+            <form>
                 <fieldset>
-                    <legend>
-                        Datos personales
-                    </legend>
-                    <label>
-                        Id: <input type="number" required>
-                    </label>
-                    <label>
-                        Nombre: <input type="text" required>
-                    </label>
-                    <label>
-                        Estado:
-                        <input type="radio" name="estado" value="vivo" checked> Vivo
-                        <input type="radio" name="estado" value="muerto" checked> Muerto
-                        <input type="radio" name="estado" value="desconocido" checked> Desconocido
-                    </label>
-                    <label>
-                        Especie: <input type="text" required>
-                    </label>
-                    <label>
-                        Tipo: <input type="text">
-                    </label>
-                    <label>
-                        Género:
-                        <input type="radio" name="genero" value="masculino" checked> Masculino
-                        <input type="radio" name="genero" value="femenino" checked> Femenino
-                    </label>
+                    <legend>Identidad del personaje</legend>
+                    <p>
+                        <label>Nombre*:
+                            <input type="text" name="name" minlength="2" maxlength="50" required>
+                        </label>
+                    </p>
+                    <fieldset>
+                        <legend>Estado*</legend>
+                        <label><input type="radio" name="status" value="Alive" required> Vivo</label>
+                        <label><input type="radio" name="status" value="Dead"> Muerto</label>
+                        <label><input type="radio" name="status" value="unknown"> Desconocido</label>
+                    </fieldset>
+                    <p>
+                        <label>Especie*:
+                            <input type="text" name="species" minlength="2" maxlength="30" required>
+                        </label>
+                    </p>
+                    <p>
+                        <label>Tipo:
+                            <input type="text" name="type" maxlength="50">
+                        </label>
+                    </p>
+                    <p>
+                        <label>Género*:
+                            <select name="gender" required>
+                                <option value="">Elige una opción</option>
+                                <option value="Female">Femenino</option>
+                                <option value="Male">Masculino</option>
+                                <option value="Genderless">Sin género</option>
+                                <option value="unknown">Desconocido</option>
+                            </select>
+                        </label>
+                    </p>
                 </fieldset>
                 <fieldset>
-                    <legend>
-                        Lugar de origen
-                    </legend>
-                    <input type="text">
+                    <legend>Lugares</legend>
+                    <p>
+                        <label>Lugar de origen:
+                            <input type="text" name="origin_name" maxlength="50">
+                        </label>
+                    </p>
+                    <p>
+                        <label>Última ubicación conocida*:
+                            <input type="text" name="location_name" maxlength="50" required>
+                        </label>
+                    </p>
                 </fieldset>
                 <fieldset>
-                    <legend>
-                        Última ubicación conocida
-                    </legend>
-                    <input type="text" required>
+                    <legend>Apariciones e imagen</legend>
+                    <p>
+                        <label>Número de episodios en los que aparece*:
+                            <input type="number" name="episodes" min="1" max="51" required>
+                        </label>
+                    </p>
+                    <p>
+                        <label>Dirección de la imagen*:
+                            <input type="url" name="image" placeholder="https://ejemplo.com/personaje.jpeg" required>
+                        </label>
+                    </p>
                 </fieldset>
-                <button type="submit">Enviar</button>
+                <button type="submit">Enviar propuesta</button>
             </form>
         </main>
+        <a href="catalogo.html">Volver al catálogo</a>
+        <a href="index.html">Volver a la página principal</a>
     </body>
 </html>
