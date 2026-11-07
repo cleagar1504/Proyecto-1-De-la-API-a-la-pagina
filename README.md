@@ -4,7 +4,7 @@
 
 - He elegido una API de [**Rick and Morty**](https://rickandmortyapi.com/), la cual se encuentra en la categoría **Games & Comics** del repositorio Public APIs proporcionado en este proyecto.
 - Esta API la mantiene el usuario de GitHub **Axel Fuhrmann**.
-- La documentación correspondiente a esta API se encuentra en el siguiente repositorio: https://rickandmortyapi.com/documentation
+- La documentación correspondiente a esta API se encuentra en la siguiente dirección: https://rickandmortyapi.com/documentation
 - Es una API de **código abierto** con **licencia BSD**, sin clave de acceso y con HTTPS.
 - Para este proyecto he realizado las siguientes peticiones, cuyas respuestas están guardadas en la carpeta `datos/`:
     - [character_1.json](datos/character_1.json): https://rickandmortyapi.com/api/character/1
@@ -12,12 +12,12 @@
     - [character_3.json](datos/character_3.json): https://rickandmortyapi.com/api/character/3
     - [character_4.json](datos/character_4.json): https://rickandmortyapi.com/api/character/4
     - `character_5.json` a `character_12.json`: https://rickandmortyapi.com/api/character/5,6,7,8,9,10,11,12 (una sola petición cuya respuesta he separado en un fichero por personaje)
-    - [episode_1.json](datos/episode_1.json) a [episode_4.json](datos/episode_4.json): https://rickandmortyapi.com/api/episode/1 (y 2, 3 y 4)
-    - [location_1.json](datos/location_1.json) a [location_4.json](datos/location_4.json): https://rickandmortyapi.com/api/location/1 (y 2, 3 y 4)
+    - [episode_1.json](datos/episode_1.json) y [episode_2.json](datos/episode_2.json): https://rickandmortyapi.com/api/episode/1 y https://rickandmortyapi.com/api/episode/2
+    - [location_1.json](datos/location_1.json) y [location_2.json](datos/location_2.json): https://rickandmortyapi.com/api/location/1 y https://rickandmortyapi.com/api/location/2
 
 ## 2) Tabla de campos
 
-La colección principal del sitio son los **personajes** (`/api/character`). Junto con los **episodios** (`/api/episode`) y las **localizaciones** (`/api/location`), los cuales son datos complementarios que enriquecen sus fichas.
+La colección principal del sitio son los **personajes** (/api/character). Los **episodios** (/api/episode) y las **localizaciones** (/api/location) son datos complementarios, con ficha propia.
 
 ### Personaje (`/api/character/{id}`)
  
@@ -40,7 +40,7 @@ La colección principal del sitio son los **personajes** (`/api/character`). Jun
  
 ### Episodio (`/api/episode/{id}`)
  
-| CAMPO DEL JSON | TIPO | QUÉ ES PARA EL LECTOR |
+| Campo del JSON | Tipo | Qué es para el lector |
 | --- | --- | --- |
 | `name` | texto | El título del episodio. |
 | `air_date` | texto con fecha en inglés (`December 2, 2013`) | La fecha de emisión. Al no venir en formato ISO, escribo yo su valor para máquinas en `datetime`. |
@@ -50,7 +50,7 @@ La colección principal del sitio son los **personajes** (`/api/character`). Jun
  
 ### Localización (`/api/location/{id}`)
  
-| CAMPO DEL JSON | TIPO | QUÉ ES PARA EL LECTOR |
+| Campo del JSON | Tipo | Qué es para el lector |
 | --- | --- | --- |
 | `name` | texto | El nombre del lugar (Earth (C-137), Abadango…). |
 | `type` | texto | El tipo de lugar (Planet, Cluster…): «Tipo: Planet». |
@@ -60,7 +60,7 @@ La colección principal del sitio son los **personajes** (`/api/character`). Jun
 
 ## 3) Qué hay en cada página
 
-- `index.html`: portada. Explica qué es el sitio y de dónde salen los datos, presenta tres personajes destacados con enlace a su ficha e incluye el tráiler de la serie.
+- `index.html`: portada. Explica qué es el sitio y de dónde salen los datos, presenta tres personajes destacados con enlace a su ficha e incluye un vídeo musical de la serie.
 - `catalogo.html`: los 12 personajes agrupados por estado (vivos, muertos y desconocido), con imagen, estado, especie, género y enlace a su ficha.
 - `fichas/character_1.html` … `character_12.html`: una ficha por personaje, todas con la misma plantilla.
 - `fichas/episode_1.html` y `episode_2.html`: una ficha por episodio, todas con la misma plantilla.
@@ -74,7 +74,7 @@ En todas las páginas hay un enlace inicial para saltar al contenido, la misma c
 ## 4) Decisiones de marcado
 
 1. **Datos de la ficha: lista de descripción en lugar de tabla o párrafos.** Estado, especie, género, origen… se leen como «nombre: valor», así que uso `<dl>` con `<dt>` y `<dd>`. Dudé con una tabla de dos columnas, pero una tabla sirve para comparar filas y columnas y eso lo reservo para la comparativa.
-2. **Campo `type` vacío.** En casi todos los personajes viene como cadena vacía.
+2. **Campo type vacío.** En casi todos los personajes viene como cadena vacía. Dudé entre mostrar un guion o un texto, pero eso sería inventar contenido, así que el parámetro «Tipo» solo aparece en la ficha cuando hay valor.
 3. **Fechas.** `created` viene en ISO 8601, así que uso `<time datetime="2017-11-04T18:48:46.250Z">` con el texto legible en español («4 de noviembre de 2017») dentro. Así la fecha la entienden las personas y las máquinas.
 4. **Catálogo: lista de `<article>` agrupada en `<section>`.** Cada personaje podría publicarse por separado y seguiría teniendo sentido, por eso es un `<article>` con su `<h3>`. Dudé con una tabla como la del JSON, pero un catálogo con imagen y enlace se entiende mejor como lista de elementos. Los agrupo por estado.
 5. **Formulario: radios y desplegable.** El estado tiene tres opciones cortas y conviene verlas todas a la vez. El género tiene cuatro valores en la API y ocupa menos como `<select>`. Los `value` coinciden con los del JSON y el texto visible está en español.
@@ -91,3 +91,5 @@ Resultado de pasar cada página por el validador del W3C:
 | sobre-los-datos.html | 0 | 0 |
 | propuesta.html | 0 | 0 |
 | fichas/character_1.html … character_12.html | 0 | 0 |
+| fichas/episode_1.html y fichas/episode_2.html | 0 | 0 |
+| fichas/location_1.html y fichas/location_2.html | 0 | 0 |
