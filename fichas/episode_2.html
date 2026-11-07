@@ -1,55 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="UTF-8">
-        <title>episode_2</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lawnmower Dog · Ficha de episodio · Rick y Morty</title>
     </head>
     <body>
-        <table>
-            <thead>
-                <tr>
-                    <th>id</th>
-                    <th>name</th>
-                    <th>air_date</th>
-                    <th>episode</th>
-                    <th>characters</th>
-                    <th>url</th>
-                    <th>created</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>2</td>
-                    <td>Lawnmower Dog</td>
-                    <td>December 9, 2013</td>
-                    <td>S01E02</td>
-                    <td>
-                        <ul class="lista">
-                            <li>https://rickandmortyapi.com/api/character/1</li>
-                            <li>https://rickandmortyapi.com/api/character/2</li>
-                            <li>https://rickandmortyapi.com/api/character/38</li>
-                            <li>https://rickandmortyapi.com/api/character/46</li>
-                            <li>https://rickandmortyapi.com/api/character/63</li>
-                            <li>https://rickandmortyapi.com/api/character/80</li>
-                            <li>https://rickandmortyapi.com/api/character/175</li>
-                            <li>https://rickandmortyapi.com/api/character/221</li>
-                            <li>https://rickandmortyapi.com/api/character/239</li>
-                            <li>https://rickandmortyapi.com/api/character/246</li>
-                            <li>https://rickandmortyapi.com/api/character/304</li>
-                            <li>https://rickandmortyapi.com/api/character/305</li>
-                            <li>https://rickandmortyapi.com/api/character/306</li>
-                            <li>https://rickandmortyapi.com/api/character/329</li>
-                            <li>https://rickandmortyapi.com/api/character/338</li>
-                            <li>https://rickandmortyapi.com/api/character/396</li>
-                            <li>https://rickandmortyapi.com/api/character/397</li>
-                            <li>https://rickandmortyapi.com/api/character/398</li>
-                            <li>https://rickandmortyapi.com/api/character/405</li>
-                        </ul>
-                    </td>
-                    <td>https://rickandmortyapi.com/api/episode/2</td>
-                    <td>2017-11-10T12:56:33.916Z</td>
-                </tr>
-            </tbody>
-        </table>
+        <!-- Enlace para saltar la cabecera con el teclado -->
+        <a href="#contenido">Saltar al contenido</a>
+
+        <!-- Cabecera y navegación principal -->
+        <header>
+            <a href="../index.html">
+                <img src="../assets/img/rickymorty.png" alt="Logotipo de Rick y Morty: ir a la portada" width="150" height="150">
+            </a>
+            <nav aria-label="Principal">
+                <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../catalogo.html">Catálogo</a></li>
+                        <li><a href="../comparativa.html">Comparativa</a></li>
+                        <li><a href="../sobre-los-datos.html">Sobre los datos</a></li>
+                        <li><a href="../propuesta.html">Proponer un personaje</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal de la página -->
+        <main id="contenido">
+            <article>
+                <h1>Lawnmower Dog</h1>
+                <h2>Datos del episodio</h2>
+                <dl>
+                    <dt>Código: </dt>
+                    <dd>S01E02</dd>
+                    <dt>Fecha de emisión: </dt>
+                    <dd><time datetime="2013-12-09">9 de diciembre de 2013</time></dd>
+                    <dt>Aparecen </dt>
+                    <dd>19 personajes</dd>
+                    <dt>Registro creado en la API: </dt>
+                    <dd><time datetime="2017-11-10T12:56:33.916Z">10 de noviembre de 2017</time></dd>
+                </dl>
+                <p><a href="https://rickandmortyapi.com/api/episode/2">Ver los datos originales de Lawnmower Dog en la API (JSON)</a></p>
+            </article>
+            <p><a href="../index.html">Volver a la página principal</a></p>
+        </main>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>Datos de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>.</p>
+        </footer>
     </body>
 </html>

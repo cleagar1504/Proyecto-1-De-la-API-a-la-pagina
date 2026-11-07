@@ -1,57 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>character_12</title>
-    </head>
-    <body>
-        <table>
-            <thead>
-                <tr>
-                    <th>id</th>
-                    <th>name</th>
-                    <th>status</th>
-                    <th>species</th>
-                    <th>type</th>
-                    <th>gender</th>
-                    <th>image</th>
-                    <th>episode</th>
-                    <th>url</th>
-                    <th>created</th>
-                    <th class="section-col">origin</th>
-                    <th>name</th>
-                    <th>url</th>
-                    <th class="section-col">location</th>
-                    <th>name</th>
-                    <th>url</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>12</td>
-                    <td>Alexander</td>
-                    <td>Dead</td>
-                    <td>Human</td>
-                    <td></td>
-                    <td>Male</td>
-                    <td>https://rickandmortyapi.com/api/character/avatar/12.jpeg</td>
-                    <td>
-                        <ul class="lista">
-                            <li>https://rickandmortyapi.com/api/episode/3</li>
-                        </ul>
-                    </td>
-                    <td>https://rickandmortyapi.com/api/character/12</td>
-                    <td>2017-11-04T20:32:33.144Z</td>
-                    <td class="section-col"></td>
-                    <td>Earth (C-137)</td>
-                    <td>https://rickandmortyapi.com/api/location/1</td>
-                    <td class="section-col"></td>
-                    <td>Anatomy Park</td>
-                    <td>https://rickandmortyapi.com/api/location/5</td>
-                </tr>
-            </tbody>
-        </table>
-        <a href="../catalogo.html">Volver al catálogo</a>
-        <a href="../index.html">Volver a la página principal</a>
-    </body>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander · Ficha de personaje · Rick y Morty</title>
+</head>
+<body>
+    <!-- Enlace para saltar la cabecera con el teclado -->
+    <a href="#contenido">Saltar al contenido</a>
+
+    <!-- Cabecera y navegación principal -->
+    <header>
+        <a href="../index.html">
+            <img src="../assets/img/rickymorty.png" alt="Logotipo de Rick y Morty: ir a la portada" width="150" height="150">
+        </a>
+        <nav aria-label="Principal">
+            <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../catalogo.html">Catálogo</a></li>
+                    <li><a href="../comparativa.html">Comparativa</a></li>
+                    <li><a href="../sobre-los-datos.html">Sobre los datos</a></li>
+                    <li><a href="../propuesta.html">Proponer un personaje</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main id="contenido">
+        <article>
+            <h1>Alexander</h1>
+            <figure>
+                <img src="../assets/img/alexander.jpeg" alt="Retrato de Alexander" width="300" height="300">
+                <figcaption>Imagen de Alexander proporcionada por The Rick and Morty API.</figcaption>
+            </figure>
+            <h2>Datos del personaje</h2>
+            <dl>
+                <dt>Estado: </dt>
+                <dd>Dead</dd>
+                <dt>Especie: </dt>
+                <dd>Human</dd>
+                <dt>Género: </dt>
+                <dd>Male</dd>
+                <dt>Origen: </dt>
+                <dd>Earth (C-137)</dd>
+                <dt>Última ubicación conocida: </dt>
+                <dd>Anatomy Park</dd>
+                <dt>Aparece en </dt>
+                <dd>1 episodio</dd>
+                <dt>Registro creado en la API: </dt>
+                <dd><time datetime="2017-11-04T20:32:33.144Z">4 de noviembre de 2017</time></dd>
+            </dl>
+            <p><a href="https://rickandmortyapi.com/api/character/12">Ver los datos originales de Alexander en la API (JSON)</a></p>
+        </article>
+        <p><a href="../catalogo.html">Volver al catálogo</a></p>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Datos e imágenes de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>.</p>
+    </footer>
+</body>
 </html>

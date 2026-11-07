@@ -1,61 +1,127 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Transformación Markdown a HTML</title>
-</head>
-<body>
-    <!-- Columna Izquierda: Código Markdown Original -->
-    <section>
-        <h3>Markdown (Origen)</h3>
-        <pre><code>## 1) API a utilizar
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sobre los datos · Rick y Morty</title>
+    </head>
+    <body>
+        <!-- Enlace para saltar la cabecera con el teclado -->
+        <a href="#contenido">Saltar al contenido</a>
 
-- He elegido una API de [**Rick and Morty**](https://rickandmortyapi.com), la cual se encuentra en la categoría **Games & Comics** del repositorio Public APIs proporcionado en este proyecto.
-- Esta API la mantiene el usuario de GitHub **Axel Fuhrmann**.
-- La documentación correspondiente a esta API se encuentra en el siguiente repositorio: https://rickandmortyapi.comdocumentation
-- Esta API es de **código abierto** y utiliza una **licencia BSD**.
-- Para este proyecto he realizado las siguientes peticiones, cuyos json se encuentran en la carpeta `datos/`:
-    - &lt;a href="./datos/character_1.json" class="enlace-invisible"&gt;character_1.json&lt;/a&gt;: https://rickandmortyapi.comapi/character/1
-    - &lt;a href="./datos/character_2.json" class="enlace-invisible"&gt;character_2.json&lt;/a&gt;: https://rickandmortyapi.comapi/character/2
-    - &lt;a href="./datos/character_3.json" class="enlace-invisible"&gt;character_3.json&lt;/a&gt;: https://rickandmortyapi.comapi/character/3
-    - &lt;a href="./datos/character_4.json" class="enlace-invisible"&gt;character_4.json&lt;/a&gt;: https://rickandmortyapi.comapi/character/4
-    - &lt;a href="./datos/episode_1.json" class="enlace-invisible"&gt;episode_1.json&lt;/a&gt;: https://rickandmortyapi.comapi/episode/1
-    - &lt;a href="./datos/episode_2.json" class="enlace-invisible"&gt;episode_2.json&lt;/a&gt;: https://rickandmortyapi.comapi/episode/2
-    - &lt;a href="./datos/episode_3.json" class="enlace-invisible"&gt;episode_3.json&lt;/a&gt;: https://rickandmortyapi.comapi/episode/3
-    - &lt;a href="./datos/episode_4.json" class="enlace-invisible"&gt;episode_4.json&lt;/a&gt;: https://rickandmortyapi.comapi/episode/4
-    - &lt;a href="./datos/location_1.json" class="enlace-invisible"&gt;location_1.json&lt;/a&gt;: https://rickandmortyapi.comapi/location/1
-    - &lt;a href="./datos/location_2.json" class="enlace-invisible"&gt;location_2.json&lt;/a&gt;: https://rickandmortyapi.comapi/location/2
-    - &lt;a href="./datos/location_3.json" class="enlace-invisible"&gt;location_3.json&lt;/a&gt;: https://rickandmortyapi.comapi/location/3
-    - &lt;a href="./datos/location_4.json" class="enlace-invisible"&gt;location_4.json&lt;/a&gt;: https://rickandmortyapi.comapi/location/4</code></pre>
-    </section>
-
-    <!-- Columna Derecha: HTML Renderizado -->
-    <article>
-        <h3>Resultado (HTML)</h3>
-        <h2>1) API a utilizar</h2>
-        <ul>
-            <li>He elegido una API de <a href="https://rickandmortyapi.com" target="_blank"><strong>Rick and Morty</strong></a>, la cual se encuentra en la categoría <strong>Games & Comics</strong> del repositorio Public APIs proporcionado en este proyecto.</li>
-            <li>Esta API la mantiene el usuario de GitHub <strong>Axel Fuhrmann</strong>.</li>
-            <li>La documentación correspondiente a esta API se encuentra en el siguiente repositorio: <a href="https://rickandmortyapi.comdocumentation" target="_blank">https://rickandmortyapi.comdocumentation</a></li>
-            <li>Esta API es de <strong>código abierto</strong> y utiliza una <strong>licencia BSD</strong>.</li>
-            <li>Para este proyecto he realizado las siguientes peticiones, cuyos json se encuentran en la carpeta <code>datos/</code>:
+        <!-- Cabecera y navegación principal -->
+        <header>
+            <a href="index.html">
+                <img src="assets/img/rickymorty.png" alt="Logotipo de Rick y Morty: ir a la portada" width="150" height="150">
+            </a>
+            <nav aria-label="Principal">
                 <ul>
-                    <li><a href="./datos/character_1.json" class="enlace-invisible">character_1.json</a>: <a href="https://rickandmortyapi.comapi/character/1" target="_blank">https://rickandmortyapi.comapi/character/1</a></li>
-                    <li><a href="./datos/character_2.json" class="enlace-invisible">character_2.json</a>: <a href="https://rickandmortyapi.comapi/character/2" target="_blank">https://rickandmortyapi.comapi/character/2</a></li>
-                    <li><a href="./datos/character_3.json" class="enlace-invisible">character_3.json</a>: <a href="https://rickandmortyapi.comapi/character/3" target="_blank">https://rickandmortyapi.comapi/character/3</a></li>
-                    <li><a href="./datos/character_4.json" class="enlace-invisible">character_4.json</a>: <a href="https://rickandmortyapi.comapi/character/4" target="_blank">https://rickandmortyapi.comapi/character/4</a></li>
-                    <li><a href="./datos/episode_1.json" class="enlace-invisible">episode_1.json</a>: <a href="https://rickandmortyapi.comapi/episode/1" target="_blank">https://rickandmortyapi.comapi/episode/1</a></li>
-                    <li><a href="./datos/episode_2.json" class="enlace-invisible">episode_2.json</a>: <a href="https://rickandmortyapi.comapi/episode/2" target="_blank">https://rickandmortyapi.comapi/episode/2</a></li>
-                    <li><a href="./datos/episode_3.json" class="enlace-invisible">episode_3.json</a>: <a href="https://rickandmortyapi.comapi/episode/3" target="_blank">https://rickandmortyapi.comapi/episode/3</a></li>
-                    <li><a href="./datos/episode_4.json" class="enlace-invisible">episode_4.json</a>: <a href="https://rickandmortyapi.comapi/episode/4" target="_blank">https://rickandmortyapi.comapi/episode/4</a></li>
-                    <li><a href="./datos/location_1.json" class="enlace-invisible">location_1.json</a>: <a href="https://rickandmortyapi.comapi/location/1" target="_blank">https://rickandmortyapi.comapi/location/1</a></li>
-                    <li><a href="./datos/location_2.json" class="enlace-invisible">location_2.json</a>: <a href="https://rickandmortyapi.comapi/location/2" target="_blank">https://rickandmortyapi.comapi/location/2</a></li>
-                    <li><a href="./datos/location_3.json" class="enlace-invisible">location_3.json</a>: <a href="https://rickandmortyapi.comapi/location/3" target="_blank">https://rickandmortyapi.comapi/location/3</a></li>
-                    <li><a href="./datos/location_4.json" class="enlace-invisible">location_4.json</a>: <a href="https://rickandmortyapi.comapi/location/4" target="_blank">https://rickandmortyapi.comapi/location/4</a></li>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="comparativa.html">Comparativa</a></li>
+                        <li><a href="sobre-los-datos.html" aria-current="page">Sobre los datos</a></li>
+                        <li><a href="propuesta.html">Proponer un personaje</a></li>
                 </ul>
-            </li>
-        </ul>
-    </article>
-</body>
+            </nav>
+        </header>
+
+        <!-- Contenido principal de la página -->
+        <main id="contenido">
+            <h1>Sobre los datos</h1>
+            <section>
+                <h2>La API</h2>
+                <dl>
+                    <dt>Nombre</dt>
+                    <dd><a href="https://rickandmortyapi.com/">The Rick and Morty API</a></dd>
+                    <dt>Categoría en Public APIs</dt>
+                    <dd>Games &amp; Comics</dd>
+                    <dt>Mantenimiento</dt>
+                    <dd>Axel Fuhrmann</dd>
+                    <dt>Documentación</dt>
+                    <dd><a href="https://rickandmortyapi.com/documentation">rickandmortyapi.com/documentation</a></dd>
+                    <dt>Licencia</dt>
+                    <dd>BSD (código abierto)</dd>
+                    <dt>Atribución</dt>
+                    <dd>Los datos y las imágenes proceden de The Rick and Morty API. Los personajes pertenecen a sus creadores y a Adult Swim.</dd>
+                </dl>
+            </section>
+            <section>
+                <h2>Peticiones realizadas</h2>
+                <p>Las respuestas están guardadas tal cual en la carpeta <code>datos/</code>. El sitio muestra solo los personajes; las respuestas de episodios y localizaciones se exploraron para conocer la API.</p>
+                <h3>Personajes</h3>
+                <ul>
+                    <li><code>datos/character_1.json</code>: <a href="https://rickandmortyapi.com/api/character/1">https://rickandmortyapi.com/api/character/1</a></li>
+                    <li><code>datos/character_2.json</code>: <a href="https://rickandmortyapi.com/api/character/2">https://rickandmortyapi.com/api/character/2</a></li>
+                    <li><code>datos/character_3.json</code>: <a href="https://rickandmortyapi.com/api/character/3">https://rickandmortyapi.com/api/character/3</a></li>
+                    <li><code>datos/character_4.json</code>: <a href="https://rickandmortyapi.com/api/character/4">https://rickandmortyapi.com/api/character/4</a></li>
+                    <li><code>datos/character_5.json</code> a <code>datos/character_12.json</code>: <a href="https://rickandmortyapi.com/api/character/5,6,7,8,9,10,11,12">https://rickandmortyapi.com/api/character/5,6,7,8,9,10,11,12</a> (una sola petición cuya respuesta se ha separado en un fichero por personaje)</li>
+                </ul>
+                <h3>Episodios y localizaciones</h3>
+                <ul>
+                    <li><code>datos/episode_1.json</code>: <a href="https://rickandmortyapi.com/api/episode/1">https://rickandmortyapi.com/api/episode/1</a></li>
+                    <li><code>datos/episode_2.json</code>: <a href="https://rickandmortyapi.com/api/episode/2">https://rickandmortyapi.com/api/episode/2</a></li>
+                    <li><code>datos/location_1.json</code>: <a href="https://rickandmortyapi.com/api/location/1">https://rickandmortyapi.com/api/location/1</a></li>
+                    <li><code>datos/location_2.json</code>: <a href="https://rickandmortyapi.com/api/location/2">https://rickandmortyapi.com/api/location/2</a></li>
+                </ul>
+            </section>
+            <section>
+                <h2>Del JSON al HTML</h2>
+                <p>Así se transforma la respuesta de la API para Abadango Cluster Princess en su ficha. Cada dato usa la etiqueta que mejor describe su significado: el nombre es el título, la imagen forma una unidad con su pie, los datos «nombre: valor» son una lista de descripción y la fecha de alta es una fecha que entienden las máquinas.</p>
+                <h3>JSON de la API (<code>datos/character_6.json</code>)</h3>
+                <pre><code>{
+                    "id": 6,
+                    "name": "Abadango Cluster Princess",
+                    "status": "Alive",
+                    "species": "Alien",
+                    "type": "",
+                    "gender": "Female",
+                    "origin": {
+                        "name": "Abadango",
+                        "url": "https://rickandmortyapi.com/api/location/2"
+                    },
+                    "location": {
+                        "name": "Abadango",
+                        "url": "https://rickandmortyapi.com/api/location/2"
+                    },
+                    "image": "https://rickandmortyapi.com/api/character/avatar/6.jpeg",
+                    "episode": [
+                        "https://rickandmortyapi.com/api/episode/27"
+                    ],
+                    "url": "https://rickandmortyapi.com/api/character/6",
+                    "created": "2017-11-04T19:50:28.250Z"
+                }</code></pre>
+                            <h3>HTML resultante (<code>fichas/character_6.html</code>)</h3>
+                            <pre><code>&lt;article&gt;
+                    &lt;h1&gt;Abadango Cluster Princess&lt;/h1&gt;
+                    &lt;figure&gt;
+                        &lt;img src="../assets/img/abadango-cluster-princess.jpeg" alt="Retrato de Abadango Cluster Princess, personaje alienígena vivo" width="300" height="300"&gt;
+                        &lt;figcaption&gt;Imagen de Abadango Cluster Princess proporcionada por The Rick and Morty API.&lt;/figcaption&gt;
+                    &lt;/figure&gt;
+                    &lt;h2&gt;Datos del personaje&lt;/h2&gt;
+                    &lt;dl&gt;
+                        &lt;dt&gt;Estado&lt;/dt&gt;
+                        &lt;dd&gt;Alive&lt;/dd&gt;
+                        &lt;dt&gt;Especie&lt;/dt&gt;
+                        &lt;dd&gt;Alien&lt;/dd&gt;
+                        &lt;dt&gt;Género&lt;/dt&gt;
+                        &lt;dd&gt;Female&lt;/dd&gt;
+                        &lt;dt&gt;Origen&lt;/dt&gt;
+                        &lt;dd&gt;Abadango&lt;/dd&gt;
+                        &lt;dt&gt;Última ubicación conocida&lt;/dt&gt;
+                        &lt;dd&gt;Abadango&lt;/dd&gt;
+                        &lt;dt&gt;Aparece en&lt;/dt&gt;
+                        &lt;dd&gt;1 episodio&lt;/dd&gt;
+                        &lt;dt&gt;Registro creado en la API&lt;/dt&gt;
+                        &lt;dd&gt;&lt;time datetime="2017-11-04T19:50:28.250Z"&gt;4 de noviembre de 2017&lt;/time&gt;&lt;/dd&gt;
+                    &lt;/dl&gt;
+                    &lt;p&gt;&lt;a href="https://rickandmortyapi.com/api/character/6"&gt;Ver los datos originales de Abadango Cluster Princess en la API (JSON)&lt;/a&gt;&lt;/p&gt;
+                &lt;/article&gt;</code></pre>
+            </section>
+        </main>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>Datos e imágenes de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>. Proyecto de Lenguajes de Marcas (1.º DAW).</p>
+        </footer>
+    </body>
 </html>

@@ -3,10 +3,30 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Proponer un personaje</title>
+        <title>Proponer un personaje · Rick y Morty</title>
     </head>
     <body>
-        <main>
+        <!-- Enlace para saltar la cabecera con el teclado -->
+        <a href="#contenido">Saltar al contenido</a>
+
+        <!-- Cabecera y navegación principal -->
+        <header>
+            <a href="index.html">
+                <img src="assets/img/rickymorty.png" alt="Logotipo de Rick y Morty: ir a la portada" width="150" height="150">
+            </a>
+            <nav aria-label="Principal">
+                <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="comparativa.html">Comparativa</a></li>
+                        <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
+                        <li><a href="propuesta.html" aria-current="page">Proponer un personaje</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal de la página -->
+        <main id="contenido">
             <h1>Proponer un personaje nuevo</h1>
             <p>Los campos marcados con * son obligatorios.</p>
             <form>
@@ -74,7 +94,10 @@
                 <button type="submit">Enviar propuesta</button>
             </form>
         </main>
-        <a href="catalogo.html">Volver al catálogo</a>
-        <a href="index.html">Volver a la página principal</a>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>Datos e imágenes de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>. Proyecto de Lenguajes de Marcas (1.º DAW).</p>
+        </footer>
     </body>
 </html>

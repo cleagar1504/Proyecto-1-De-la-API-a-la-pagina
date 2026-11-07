@@ -5,20 +5,15 @@
 - He elegido una API de [**Rick and Morty**](https://rickandmortyapi.com/), la cual se encuentra en la categoría **Games & Comics** del repositorio Public APIs proporcionado en este proyecto.
 - Esta API la mantiene el usuario de GitHub **Axel Fuhrmann**.
 - La documentación correspondiente a esta API se encuentra en el siguiente repositorio: https://rickandmortyapi.com/documentation
-- Esta API es de **código abierto** y utiliza una **licencia BSD**.
-- Para este proyecto he realizado las siguientes peticiones, cuyos json se encuentran en la carpeta `datos/`:
-    - <a href="./datos/character_1.json" class="enlace-invisible">character_1.json</a>: https://rickandmortyapi.com/api/character/1
-    - <a href="./datos/character_2.json" class="enlace-invisible">character_2.json</a>: https://rickandmortyapi.com/api/character/2
-    - <a href="./datos/character_3.json" class="enlace-invisible">character_3.json</a>: https://rickandmortyapi.com/api/character/3
-    - <a href="./datos/character_4.json" class="enlace-invisible">character_4.json</a>: https://rickandmortyapi.com/api/character/4
-    - <a href="./datos/episode_1.json" class="enlace-invisible">episode_1.json</a>: https://rickandmortyapi.com/api/episode/1
-    - <a href="./datos/episode_2.json" class="enlace-invisible">episode_2.json</a>: https://rickandmortyapi.com/api/episode/2
-    - <a href="./datos/episode_3.json" class="enlace-invisible">episode_3.json</a>: https://rickandmortyapi.com/api/episode/3
-    - <a href="./datos/episode_4.json" class="enlace-invisible">episode_4.json</a>: https://rickandmortyapi.com/api/episode/4
-    - <a href="./datos/location_1.json" class="enlace-invisible">location_1.json</a>: https://rickandmortyapi.com/api/location/1
-    - <a href="./datos/location_2.json" class="enlace-invisible">location_2.json</a>: https://rickandmortyapi.com/api/location/2
-    - <a href="./datos/location_3.json" class="enlace-invisible">location_3.json</a>: https://rickandmortyapi.com/api/location/3
-    - <a href="./datos/location_4.json" class="enlace-invisible">location_4.json</a>: https://rickandmortyapi.com/api/location/4
+- Es una API de **código abierto** con **licencia BSD**, sin clave de acceso y con HTTPS.
+- Para este proyecto he realizado las siguientes peticiones, cuyas respuestas están guardadas en la carpeta `datos/`:
+    - [character_1.json](datos/character_1.json): https://rickandmortyapi.com/api/character/1
+    - [character_2.json](datos/character_2.json): https://rickandmortyapi.com/api/character/2
+    - [character_3.json](datos/character_3.json): https://rickandmortyapi.com/api/character/3
+    - [character_4.json](datos/character_4.json): https://rickandmortyapi.com/api/character/4
+    - `character_5.json` a `character_12.json`: https://rickandmortyapi.com/api/character/5,6,7,8,9,10,11,12 (una sola petición cuya respuesta he separado en un fichero por personaje)
+    - [episode_1.json](datos/episode_1.json) a [episode_4.json](datos/episode_4.json): https://rickandmortyapi.com/api/episode/1 (y 2, 3 y 4)
+    - [location_1.json](datos/location_1.json) a [location_4.json](datos/location_4.json): https://rickandmortyapi.com/api/location/1 (y 2, 3 y 4)
 
 ## 2) Tabla de campos
 
@@ -26,22 +21,22 @@ La colección principal del sitio son los **personajes** (`/api/character`). Jun
 
 ### Personaje (`/api/character/{id}`)
  
-| CAMPO DEL JSON | TIPO | QUÉ ES PARA EL LECTOR |
+| Campo del JSON | Tipo | Qué es para el lector |
 | --- | --- | --- |
-| `id` | número | Identificador interno de la API. El lector no lo necesita; solo me sirve para identificar cada elemento del catálogo. |
-| `name` | texto | El título de la ficha, el título de cada elemento del catálogo y el texto del enlace a su ficha. |
-| `status` | texto de lista cerrada (`Alive`, `Dead`, `unknown`) | Dato clave que se lee como «Estado: Alive» en catálogo y ficha, y columna de la comparativa. En el formulario es un desplegable. |
-| `species` | texto | La categoría del personaje (Human, Alien…). Dato clave y criterio para agrupar el catálogo. |
-| `type` | texto (puede venir vacío) | Matiz o subtipo de la especie. Solo se muestra cuando tiene valor; en Rick y Morty viene vacío. |
-| `gender` | texto de lista cerrada | Dato de la ficha que se lee como «Género: Male». |
+| `id` | número | Identificador interno de la API. El lector no lo necesita y no se muestra; solo sirve para nombrar el fichero de la ficha. |
+| `name` | texto | El título de la ficha (`h1`), el título de cada elemento del catálogo, el texto del enlace a su ficha y la cabecera de fila en la comparativa. |
+| `status` | texto de lista cerrada (`Alive`, `Dead`, `unknown`) | Dato clave que se lee como «Estado: Alive». Sirve para agrupar el catálogo y es una columna de la comparativa. En el formulario son botones de radio. |
+| `species` | texto | La categoría del personaje (Human, Alien…). Dato clave en catálogo, ficha y comparativa. |
+| `type` | texto (puede venir vacío) | Subtipo de la especie. Solo se muestra en la ficha cuando tiene valor. |
+| `gender` | texto de lista cerrada (`Female`, `Male`, `Genderless`, `unknown`) | Dato que se lee como «Género: Male». En el formulario es un desplegable. |
 | `origin.name` | texto | El lugar de origen: «Origen: Earth (C-137)». Puede valer `unknown`. |
-| `origin.url` | URL (a veces vacía) | Dirección de la localización en la API. |
-| `location.name` | texto | La última ubicación conocida: «Última ubicación: Citadel of Ricks». |
-| `location.url` | URL | Igual que `origin.url`: apunta a la API. |
-| `image` | URL de una imagen JPEG | La imagen principal del personaje. La guardo en `assets/img/` y la muestro con su texto alternativo (y con pie en las fichas). |
-| `episode[]` | lista de URLs | Cada URL es un episodio en el que aparece. Lo que le importa al lector es cuántos son: «Episodios: 51». Es la columna numérica de la comparativa, con su media y su máximo en la fila de resumen. |
-| `url` | URL | La dirección del personaje en la API, es decir, la fuente del dato. |
-| `created` | fecha y hora (ISO 8601) | Cuándo se añadió el registro a la API. Se marca como fecha interpretable por máquinas. |
+| `origin.url` | URL (a veces vacía) | Dirección de la localización en la API. No se muestra: apunta fuera del sitio. |
+| `location.name` | texto | La última ubicación conocida: «Última ubicación conocida: Citadel of Ricks». |
+| `location.url` | URL | Igual que `origin.url`: no se muestra. |
+| `image` | URL de una imagen JPEG | La imagen principal del personaje. La he descargado a `assets/img/` y la muestro con texto alternativo y dimensiones; en la ficha va con su pie. |
+| `episode[]` | lista de URLs | Cada URL es un episodio en el que aparece. Al lector le importa cuántos son: «Aparece en: 51 episodios». Es la columna numérica de la comparativa. |
+| `url` | URL | La dirección del personaje en la API, es decir, la fuente del dato. Se enlaza al final de la ficha. |
+| `created` | fecha y hora (ISO 8601) | Cuándo se añadió el registro a la API (no cuándo «nació» el personaje). Se marca con `<time datetime>`. |
  
 ### Episodio (`/api/episode/{id}`)
  
@@ -62,3 +57,37 @@ La colección principal del sitio son los **personajes** (`/api/character`). Jun
 | `dimension` | texto | La dimensión a la que pertenece: «Dimensión: Dimension C-137». Puede valer `unknown`. |
 | `residents[]` | lista de URLs | Los personajes que viven allí; para el lector es el número de residentes. |
 | `id`, `url`, `created` | número, URL, fecha y hora | Igual que en el personaje: identificador, fuente y fecha de alta en la API. |
+
+## 3) Qué hay en cada página
+
+- `index.html`: portada. Explica qué es el sitio y de dónde salen los datos, presenta tres personajes destacados con enlace a su ficha e incluye el tráiler de la serie.
+- `catalogo.html`: los 12 personajes agrupados por estado (vivos, muertos y desconocido), con imagen, estado, especie, género y enlace a su ficha.
+- `fichas/character_1.html` … `character_12.html`: una ficha por personaje, todas con la misma plantilla.
+- `fichas/episode_1.html` y `episode_2.html`: una ficha por episodio, todas con la misma plantilla.
+- `fichas/location_1.html` y `location_2.html`: una ficha por localización, todas con la misma plantilla.
+- `comparativa.html`: tabla con los 12 personajes y cuatro datos (estado, especie, género y episodios), con una fila final de media y máximo de episodios.
+- `sobre-los-datos.html`: la API, su mantenimiento, licencia y atribución, las peticiones realizadas y un fragmento real de JSON junto al HTML en que se convierte.
+- `propuesta.html`: formulario para proponer un personaje nuevo, con campos agrupados, obligatorios marcados con asterisco y validación del navegador. No se envía a ningún servidor.
+
+En todas las páginas hay un enlace inicial para saltar al contenido, la misma cabecera, navegación y pie.
+
+## 4) Decisiones de marcado
+
+1. **Datos de la ficha: lista de descripción en lugar de tabla o párrafos.** Estado, especie, género, origen… se leen como «nombre: valor», así que uso `<dl>` con `<dt>` y `<dd>`. Dudé con una tabla de dos columnas, pero una tabla sirve para comparar filas y columnas y eso lo reservo para la comparativa.
+2. **Campo `type` vacío.** En casi todos los personajes viene como cadena vacía.
+3. **Fechas.** `created` viene en ISO 8601, así que uso `<time datetime="2017-11-04T18:48:46.250Z">` con el texto legible en español («4 de noviembre de 2017») dentro. Así la fecha la entienden las personas y las máquinas.
+4. **Catálogo: lista de `<article>` agrupada en `<section>`.** Cada personaje podría publicarse por separado y seguiría teniendo sentido, por eso es un `<article>` con su `<h3>`. Dudé con una tabla como la del JSON, pero un catálogo con imagen y enlace se entiende mejor como lista de elementos. Los agrupo por estado.
+5. **Formulario: radios y desplegable.** El estado tiene tres opciones cortas y conviene verlas todas a la vez. El género tiene cuatro valores en la API y ocupa menos como `<select>`. Los `value` coinciden con los del JSON y el texto visible está en español.
+
+## 5) Validación (HTML5, validator.w3.org)
+
+Resultado de pasar cada página por el validador del W3C:
+
+| Página | Errores | Avisos |
+| --- | --- | --- |
+| index.html | 0 | 0 |
+| catalogo.html | 0 | 0 |
+| comparativa.html | 0 | 0 |
+| sobre-los-datos.html | 0 | 0 |
+| propuesta.html | 0 | 0 |
+| fichas/character_1.html … character_12.html | 0 | 0 |

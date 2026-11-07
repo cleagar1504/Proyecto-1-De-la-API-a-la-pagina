@@ -1,54 +1,74 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>index</title>
-</head>
-<body>
-    <header>
-        <a href="index.html">
-            <img src="assets/img/rickymorty.png" alt="logotipo">
-        </a>
-        <nav>
-            <ul>
-                <li><a href="catalogo.html">Catálogo</a></li>
-                <li><a href="propuesta.html">Hacer una propuesta</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <h1>Rick y Morty</h1>
-        <p>En este proyecto encontrarás una serie de personajes, ubicaciones y episodios de referencia sobre la serie de animación Rick y Morty.</p>
-        <p>Todos estos datos han sido sacados de API <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>, en la cual podemos encontrar daatos interesantes sobre cada uno de estos elementos.</p>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rick y Morty · Personajes de la serie</title>
+    </head>
+    <body>
+        <!-- Enlace para saltar la cabecera con el teclado -->
+        <a href="#contenido">Saltar al contenido</a>
 
-        <h2>Algunos ejemplos son los siguientes:</h2>
-        <nav>
-            <ul>
-                <li>Personajes:</li>
+        <!-- Cabecera y navegación principal -->
+        <header>
+            <a href="index.html">
+                <img src="assets/img/rickymorty.png" alt="Logotipo de Rick y Morty: ir a la portada" width="150" height="150">
+            </a>
+            <nav aria-label="Principal">
                 <ul>
-                    <li><a href="fichas/character_1.html">Rick</a></li>
-                    <li><a href="fichas/character_2.html">Morty</a></li>
-                    <li><a href="fichas/character_3.html">Summer</a></li>
+                        <li><a href="index.html" aria-current="page">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="comparativa.html">Comparativa</a></li>
+                        <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
+                        <li><a href="propuesta.html">Proponer un personaje</a></li>
                 </ul>
-            </ul>
-            <ul>
-                <li>Localizaciones:</li>
+            </nav>
+        </header>
+
+        <!-- Contenido principal de la página -->
+        <main id="contenido">
+            <h1>Rick y Morty: personajes de la serie</h1>
+            <p>Este sitio reúne doce personajes de la serie de animación Rick y Morty: puedes recorrer su catálogo, abrir la ficha de cada uno y comparar sus datos en una tabla. También puedes proponer un personaje nuevo.</p>
+            <p>Todos los datos proceden de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>. En <a href="sobre-los-datos.html">Sobre los datos</a> se explica cómo se han obtenido y cómo se han transformado en esta página.</p>
+
+            <section>
+                <h2>Personajes destacados</h2>
                 <ul>
-                    <li><a href="fichas/location_1.html">Earth (C-137)</a></li>
-                    <li><a href="fichas/location_2.html">Abadango</a></li>
-                    <li><a href="fichas/location_3.html">Citadel of Ricks</a></li>
+                    <li>
+                        <article>
+                            <img src="assets/img/rick-sanchez.jpeg" alt="Retrato de Rick Sanchez" width="300" height="300">
+                            <h3>Rick Sanchez</h3>
+                            <p><a href="fichas/character_1.html">Ver la ficha de Rick Sanchez</a></p>
+                        </article>
+                    </li>
+                    <li>
+                        <article>
+                            <img src="assets/img/morty-smith.jpeg" alt="Retrato de Morty Smith" width="300" height="300">
+                            <h3>Morty Smith</h3>
+                            <p><a href="fichas/character_2.html">Ver la ficha de Morty Smith</a></p>
+                        </article>
+                    </li>
+                    <li>
+                        <article>
+                            <img src="assets/img/summer-smith.jpeg" alt="Retrato de Summer Smith" width="300" height="300">
+                            <h3>Summer Smith</h3>
+                            <p><a href="fichas/character_3.html">Ver la ficha de Summer Smith</a></p>
+                        </article>
+                    </li>
                 </ul>
-            </ul>
-            <ul>
-                <li>Episodios:</li>
-                <ul>
-                    <li><a href="fichas/episode_1.html">Pilot</a></li>
-                    <li><a href="fichas/episode_2.html">Lawnmower Dog</a></li>
-                    <li><a href="fichas/episode_3.html">Anatomy Park</a></li>
-                </ul>
-            </ul>
-        </nav>
-    </main>
-</body>
+            </section>
+
+            <!-- Vídeo -->
+             <section>
+                <h2>Video musical de Rick y Morty</h2>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/I1188GO4p1E?si=UPvNUXfq3kXrtqSY&amp;controls=0" title="Video musical de Rick y Morty publicado por Adult Swim" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>Video musical de Rick y Morty publicado por el canal de Adult Swim. Si no se reproduce, puedes <a href="https://youtu.be/I1188GO4p1E?si=y_JzaAo_JkX7U5db">verlo en YouTube</a>.</p>
+            </section>
+        </main>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>Datos e imágenes de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>.</p>
+        </footer>
+    </body>
 </html>

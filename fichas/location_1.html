@@ -1,63 +1,53 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="UTF-8">
-        <title>location_1</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Earth (C-137) · Ficha de localización · Rick y Morty</title>
     </head>
     <body>
-        <table>
-            <thead>
-                <tr>
-                    <th>id</th>
-                    <th>name</th>
-                    <th>type</th>
-                    <th>dimension</th>
-                    <th>residents</th>
-                    <th>url</th>
-                    <th>created</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>Earth (C-137)</td>
-                    <td>Planet</td>
-                    <td>Dimension C-137</td>
-                    <td>
-                        <ul class="lista">
-                            <li>https://rickandmortyapi.com/api/character/38</li>
-                            <li>https://rickandmortyapi.com/api/character/45</li>
-                            <li>https://rickandmortyapi.com/api/character/71</li>
-                            <li>https://rickandmortyapi.com/api/character/82</li>
-                            <li>https://rickandmortyapi.com/api/character/83</li>
-                            <li>https://rickandmortyapi.com/api/character/92</li>
-                            <li>https://rickandmortyapi.com/api/character/112</li>
-                            <li>https://rickandmortyapi.com/api/character/114</li>
-                            <li>https://rickandmortyapi.com/api/character/116</li>
-                            <li>https://rickandmortyapi.com/api/character/117</li>
-                            <li>https://rickandmortyapi.com/api/character/120</li>
-                            <li>https://rickandmortyapi.com/api/character/127</li>
-                            <li>https://rickandmortyapi.com/api/character/155</li>
-                            <li>https://rickandmortyapi.com/api/character/169</li>
-                            <li>https://rickandmortyapi.com/api/character/175</li>
-                            <li>https://rickandmortyapi.com/api/character/179</li>
-                            <li>https://rickandmortyapi.com/api/character/186</li>
-                            <li>https://rickandmortyapi.com/api/character/201</li>
-                            <li>https://rickandmortyapi.com/api/character/216</li>
-                            <li>https://rickandmortyapi.com/api/character/239</li>
-                            <li>https://rickandmortyapi.com/api/character/271</li>
-                            <li>https://rickandmortyapi.com/api/character/302</li>
-                            <li>https://rickandmortyapi.com/api/character/303</li>
-                            <li>https://rickandmortyapi.com/api/character/338</li>
-                            <li>https://rickandmortyapi.com/api/character/343</li>
-                            <li>https://rickandmortyapi.com/api/character/356</li>
-                            <li>https://rickandmortyapi.com/api/character/394</li>
-                        </ul>
-                    </td>
-                    <td>https://rickandmortyapi.com/api/location/1</td>
-                    <td>2017-11-10T12:42:04.162Z</td>
-                </tr>
-            </tbody>
-        </table>
+        <!-- Enlace para saltar la cabecera con el teclado -->
+        <a href="#contenido">Saltar al contenido</a>
+
+        <!-- Cabecera y navegación principal -->
+        <header>
+            <a href="../index.html">
+                <img src="../assets/img/rickymorty.png" alt="Logotipo de Rick y Morty: ir a la portada" width="150" height="150">
+            </a>
+            <nav aria-label="Principal">
+                <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../catalogo.html">Catálogo</a></li>
+                        <li><a href="../comparativa.html">Comparativa</a></li>
+                        <li><a href="../sobre-los-datos.html">Sobre los datos</a></li>
+                        <li><a href="../propuesta.html">Proponer un personaje</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Contenido principal de la página -->
+        <main id="contenido">
+            <article>
+                <h1>Earth (C-137)</h1>
+                <h2>Datos de la localización</h2>
+                <dl>
+                    <dt>Tipo: </dt>
+                    <dd>Planet</dd>
+                    <dt>Dimensión: </dt>
+                    <dd>Dimension C-137</dd>
+                    <dt>Residentes: </dt>
+                    <dd>27 personajes</dd>
+                    <dt>Registro creado en la API: </dt>
+                    <dd><time datetime="2017-11-10T12:42:04.162Z">10 de noviembre de 2017</time></dd>
+                </dl>
+                <p><a href="https://rickandmortyapi.com/api/location/1">Ver los datos originales de Earth (C-137) en la API (JSON)</a></p>
+            </article>
+            <p><a href="../index.html">Volver a la página principal</a></p>
+        </main>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>Datos de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>.</p>
+        </footer>
     </body>
 </html>
