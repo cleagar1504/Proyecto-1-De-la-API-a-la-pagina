@@ -22,3 +22,12 @@ body {
     align-items: center;
     justify-content: center;
 }
+header {
+    display: flex;
+    justify-content: space-between;
+}
+header ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
