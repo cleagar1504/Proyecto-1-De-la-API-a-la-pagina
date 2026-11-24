@@ -26,6 +26,8 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid black;
+    padding-bottom: 15px;
 }
 header nav {
     width: 60%;
@@ -45,4 +47,12 @@ main section ul {
     display: flex;
     justify-content: space-around;
     flex-wrap: wrap;
+}
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px;
+}
+dd {
+    margin: 0;
 }
