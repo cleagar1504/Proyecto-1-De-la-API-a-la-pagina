@@ -5,3 +5,20 @@ body {
     padding: 1rem;
     color: #333;
 }
+.btn-subir {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    width: 45px;
+    height: 45px;
+    background-color: #111;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 22px;
+    
+    /* Centrar el símbolo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
