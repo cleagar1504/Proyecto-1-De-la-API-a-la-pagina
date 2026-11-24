@@ -3,7 +3,7 @@ body {
     line-height: 1.5;
     margin: 0;
     padding: 1rem;
-    color: #333;
+    color: black;
 }
 .btn-subir {
     position: fixed;
@@ -55,4 +55,8 @@ dl {
 }
 dd {
     margin: 0;
+}
+footer {
+    border-top: 1px solid black;
+    padding-bottom: 15px;
 }
