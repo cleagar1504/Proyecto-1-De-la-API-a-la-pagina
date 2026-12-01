@@ -72,6 +72,16 @@ thead th {
   background-color: brown;
   color: white;
 }
+fieldset fieldset {
+  border: none;
+  padding: 0;
+  margin: 16px 0;
+}
+fieldset fieldset legend {
+  float: left;
+  padding: 0;
+  margin-right: 8px;
+}
 footer {
     border-top: 1px solid black;
     padding-top: 15px;
