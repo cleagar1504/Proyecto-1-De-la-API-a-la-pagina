@@ -63,7 +63,6 @@ dd {
 table {
   border-collapse: collapse;
   text-align: left;
-  margin-bottom: 40px;
 }
 th, td {
   padding: 12px 15px;
@@ -76,4 +75,5 @@ thead th {
 footer {
     border-top: 1px solid black;
     padding-top: 15px;
+    margin-top: 21px;
 }
