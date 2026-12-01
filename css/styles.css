@@ -40,7 +40,7 @@ header ul {
     justify-content: space-around;
     flex-wrap: wrap;
 }
-main section ul {
+.listas-personajes {
     list-style: none;
     padding: 0;
     margin: 0;
@@ -49,14 +49,18 @@ main section ul {
     flex-wrap: wrap;
 }
 dl {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  gap: 8px;
+  line-height: 1.8;
+}
+dt {
+  float: left;
+  clear: left;
+  font-weight: bold;
+  margin-right: 6px;
 }
 dd {
-    margin: 0;
+  margin: 0;
 }
 footer {
     border-top: 1px solid black;
-    padding-bottom: 15px;
+    padding-top: 15px;
 }

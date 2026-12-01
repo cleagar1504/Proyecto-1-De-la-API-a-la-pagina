@@ -17,11 +17,11 @@
             </a>
             <nav aria-label="Principal">
                 <ul>
-                        <li><a href="index.html">Inicio</a></li>
-                        <li><a href="catalogo.html">Catálogo</a></li>
-                        <li><a href="comparativa.html">Comparativa</a></li>
-                        <li><a href="sobre-los-datos.html" aria-current="page">Sobre los datos</a></li>
-                        <li><a href="propuesta.html">Proponer un personaje</a></li>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="comparativa.html">Comparativa</a></li>
+                    <li><a href="sobre-los-datos.html" aria-current="page">Sobre los datos</a></li>
+                    <li><a href="propuesta.html">Proponer un personaje</a></li>
                 </ul>
             </nav>
         </header>
@@ -32,17 +32,17 @@
             <section>
                 <h2>La API</h2>
                 <dl>
-                    <dt>Nombre</dt>
+                    <dt>Nombre:</dt>
                     <dd><a href="https://rickandmortyapi.com/">The Rick and Morty API</a></dd>
-                    <dt>Categoría en Public APIs</dt>
+                    <dt>Categoría en Public APIs:</dt>
                     <dd>Games &amp; Comics</dd>
-                    <dt>Mantenimiento</dt>
+                    <dt>Mantenimiento:</dt>
                     <dd>Axel Fuhrmann</dd>
-                    <dt>Documentación</dt>
+                    <dt>Documentación:</dt>
                     <dd><a href="https://rickandmortyapi.com/documentation">rickandmortyapi.com/documentation</a></dd>
-                    <dt>Licencia</dt>
+                    <dt>Licencia:</dt>
                     <dd>BSD (código abierto)</dd>
-                    <dt>Atribución</dt>
+                    <dt>Atribución:</dt>
                     <dd>Los datos y las imágenes proceden de The Rick and Morty API. Los personajes pertenecen a sus creadores y a Adult Swim.</dd>
                 </dl>
             </section>
@@ -70,53 +70,53 @@
                 <p>Así se transforma la respuesta de la API para Abadango Cluster Princess en su ficha. Cada dato usa la etiqueta que mejor describe su significado: el nombre es el título, la imagen forma una unidad con su pie, los datos «nombre: valor» son una lista de descripción y la fecha de alta es una fecha que entienden las máquinas.</p>
                 <h3>JSON de la API (<code>datos/character_6.json</code>)</h3>
                 <pre><code>{
-                    "id": 6,
-                    "name": "Abadango Cluster Princess",
-                    "status": "Alive",
-                    "species": "Alien",
-                    "type": "",
-                    "gender": "Female",
-                    "origin": {
-                        "name": "Abadango",
-                        "url": "https://rickandmortyapi.com/api/location/2"
-                    },
-                    "location": {
-                        "name": "Abadango",
-                        "url": "https://rickandmortyapi.com/api/location/2"
-                    },
-                    "image": "https://rickandmortyapi.com/api/character/avatar/6.jpeg",
-                    "episode": [
-                        "https://rickandmortyapi.com/api/episode/27"
-                    ],
-                    "url": "https://rickandmortyapi.com/api/character/6",
-                    "created": "2017-11-04T19:50:28.250Z"
-                }</code></pre>
-                            <h3>HTML resultante (<code>fichas/character_6.html</code>)</h3>
-                            <pre><code>&lt;article&gt;
-                    &lt;h1&gt;Abadango Cluster Princess&lt;/h1&gt;
-                    &lt;figure&gt;
-                        &lt;img src="../assets/img/abadango-cluster-princess.jpeg" alt="Retrato de Abadango Cluster Princess, personaje alienígena vivo" width="300" height="300"&gt;
-                        &lt;figcaption&gt;Imagen de Abadango Cluster Princess proporcionada por The Rick and Morty API.&lt;/figcaption&gt;
-                    &lt;/figure&gt;
-                    &lt;h2&gt;Datos del personaje&lt;/h2&gt;
-                    &lt;dl&gt;
-                        &lt;dt&gt;Estado&lt;/dt&gt;
-                        &lt;dd&gt;Alive&lt;/dd&gt;
-                        &lt;dt&gt;Especie&lt;/dt&gt;
-                        &lt;dd&gt;Alien&lt;/dd&gt;
-                        &lt;dt&gt;Género&lt;/dt&gt;
-                        &lt;dd&gt;Female&lt;/dd&gt;
-                        &lt;dt&gt;Origen&lt;/dt&gt;
-                        &lt;dd&gt;Abadango&lt;/dd&gt;
-                        &lt;dt&gt;Última ubicación conocida&lt;/dt&gt;
-                        &lt;dd&gt;Abadango&lt;/dd&gt;
-                        &lt;dt&gt;Aparece en&lt;/dt&gt;
-                        &lt;dd&gt;1 episodio&lt;/dd&gt;
-                        &lt;dt&gt;Registro creado en la API&lt;/dt&gt;
-                        &lt;dd&gt;&lt;time datetime="2017-11-04T19:50:28.250Z"&gt;4 de noviembre de 2017&lt;/time&gt;&lt;/dd&gt;
-                    &lt;/dl&gt;
-                    &lt;p&gt;&lt;a href="https://rickandmortyapi.com/api/character/6"&gt;Ver los datos originales de Abadango Cluster Princess en la API (JSON)&lt;/a&gt;&lt;/p&gt;
-                &lt;/article&gt;</code></pre>
+    "id": 6,
+    "name": "Abadango Cluster Princess",
+    "status": "Alive",
+    "species": "Alien",
+    "type": "",
+    "gender": "Female",
+    "origin": {
+        "name": "Abadango",
+        "url": "https://rickandmortyapi.com/api/location/2"
+    },
+    "location": {
+        "name": "Abadango",
+        "url": "https://rickandmortyapi.com/api/location/2"
+    },
+    "image": "https://rickandmortyapi.com/api/character/avatar/6.jpeg",
+    "episode": [
+        "https://rickandmortyapi.com/api/episode/27"
+    ],
+    "url": "https://rickandmortyapi.com/api/character/6",
+    "created": "2017-11-04T19:50:28.250Z"
+}</code></pre>
+                <h3>HTML resultante (<code>fichas/character_6.html</code>)</h3>
+                <pre><code>&lt;article&gt;
+    &lt;h1&gt;Abadango Cluster Princess&lt;/h1&gt;
+    &lt;figure&gt;
+        &lt;img src="../assets/img/abadango-cluster-princess.jpeg" alt="Retrato de Abadango Cluster Princess, personaje alienígena vivo" width="300" height="300"&gt;
+        &lt;figcaption&gt;Imagen de Abadango Cluster Princess proporcionada por The Rick and Morty API.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+    &lt;h2&gt;Datos del personaje&lt;/h2&gt;
+    &lt;dl&gt;
+        &lt;dt&gt;Estado&lt;/dt&gt;
+        &lt;dd&gt;Alive&lt;/dd&gt;
+        &lt;dt&gt;Especie&lt;/dt&gt;
+        &lt;dd&gt;Alien&lt;/dd&gt;
+        &lt;dt&gt;Género&lt;/dt&gt;
+        &lt;dd&gt;Female&lt;/dd&gt;
+        &lt;dt&gt;Origen&lt;/dt&gt;
+        &lt;dd&gt;Abadango&lt;/dd&gt;
+        &lt;dt&gt;Última ubicación conocida&lt;/dt&gt;
+        &lt;dd&gt;Abadango&lt;/dd&gt;
+        &lt;dt&gt;Aparece en&lt;/dt&gt;
+        &lt;dd&gt;1 episodio&lt;/dd&gt;
+        &lt;dt&gt;Registro creado en la API&lt;/dt&gt;
+        &lt;dd&gt;&lt;time datetime="2017-11-04T19:50:28.250Z"&gt;4 de noviembre de 2017&lt;/time&gt;&lt;/dd&gt;
+    &lt;/dl&gt;
+    &lt;p&gt;&lt;a href="https://rickandmortyapi.com/api/character/6"&gt;Ver los datos originales de Abadango Cluster Princess en la API (JSON)&lt;/a&gt;&lt;/p&gt;
+&lt;/article&gt;</code></pre>
             </section>
         </main>
 
