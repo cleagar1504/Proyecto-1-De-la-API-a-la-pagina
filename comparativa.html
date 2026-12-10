@@ -8,7 +8,9 @@
     </head>
     <body>
         <!-- Enlace para saltar la cabecera con el teclado -->
-        <a href="#" class="btn-subir">↑</a>
+        <a class="enlace-salto" href="#contenido">Saltar al contenido</a>
+        <!-- Botón para volver al principio de la página -->
+        <a href="#" class="btn-subir" aria-label="Volver arriba">↑</a>
 
         <!-- Cabecera y navegación principal -->
         <header>
@@ -25,126 +27,129 @@
                 </ul>
             </nav>
             <label class="switch-tema" title="Cambiar tema claro/oscuro">
-                <input type="checkbox" id="toggle-tema">
+                <input type="checkbox" id="toggle-tema" aria-label="Cambiar entre tema claro y oscuro">
                 <span class="deslizador"></span>
             </label>
         </header>
 
         <!-- Contenido principal de la página -->
-        <main id="contenido">
+        <figure id="contenido">
             <h1>Comparativa de personajes</h1>
             <p>Tabla con el estado, la especie, el género y el número de episodios en los que aparece cada personaje del catálogo. El nombre de cada fila enlaza con su ficha.</p>
-            <table>
-                <thead>
-                    <tr>
-                        <th scope="col">Personaje</th>
-                        <th scope="col">Estado</th>
-                        <th scope="col">Especie</th>
-                        <th scope="col">Género</th>
-                        <th scope="col">Episodios</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_1.html">Rick Sanchez</a></th>
-                        <td>Alive</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>51</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_2.html">Morty Smith</a></th>
-                        <td>Alive</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>51</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_3.html">Summer Smith</a></th>
-                        <td>Alive</td>
-                        <td>Human</td>
-                        <td>Female</td>
-                        <td>42</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_4.html">Beth Smith</a></th>
-                        <td>Alive</td>
-                        <td>Human</td>
-                        <td>Female</td>
-                        <td>42</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_5.html">Jerry Smith</a></th>
-                        <td>Alive</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>39</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_6.html">Abadango Cluster Princess</a></th>
-                        <td>Alive</td>
-                        <td>Alien</td>
-                        <td>Female</td>
-                        <td>1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_7.html">Abradolf Lincler</a></th>
-                        <td>unknown</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>2</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_8.html">Adjudicator Rick</a></th>
-                        <td>Dead</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_9.html">Agency Director</a></th>
-                        <td>Dead</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_10.html">Alan Rails</a></th>
-                        <td>Dead</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_11.html">Albert Einstein</a></th>
-                        <td>Dead</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row"><a href="fichas/character_12.html">Alexander</a></th>
-                        <td>Dead</td>
-                        <td>Human</td>
-                        <td>Male</td>
-                        <td>1</td>
-                    </tr>
-                </tbody>
-                
-                <!-- Fila de resumen: totales, media y máximo de la columna numérica -->
-                <tfoot>
-                    <tr>
-                        <th scope="row" colspan="4">Media de episodios por personaje</th>
-                        <td>19,4 episodios</td>
-                    </tr>
-                    <tr>
-                        <th scope="row" colspan="4">Máximo (Rick Sanchez y Morty Smith)</th>
-                        <td>51 episodios</td>
-                    </tr>
-                </tfoot>
-            </table>
-        </main>
+            <figure class="comparativa" tabindex="0" aria-label="Comparativa de los 12 personajes del catálogo"></figure>
+                <table>
+                    <caption>Comparativa de los 12 personajes del catálogo</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Personaje</th>
+                            <th scope="col">Estado</th>
+                            <th scope="col">Especie</th>
+                            <th scope="col">Género</th>
+                            <th scope="col">Episodios</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_1.html">Rick Sanchez</a></th>
+                            <td>Alive</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>51</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_2.html">Morty Smith</a></th>
+                            <td>Alive</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>51</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_3.html">Summer Smith</a></th>
+                            <td>Alive</td>
+                            <td>Human</td>
+                            <td>Female</td>
+                            <td>42</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_4.html">Beth Smith</a></th>
+                            <td>Alive</td>
+                            <td>Human</td>
+                            <td>Female</td>
+                            <td>42</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_5.html">Jerry Smith</a></th>
+                            <td>Alive</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>39</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_6.html">Abadango Cluster Princess</a></th>
+                            <td>Alive</td>
+                            <td>Alien</td>
+                            <td>Female</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_7.html">Abradolf Lincler</a></th>
+                            <td>unknown</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_8.html">Adjudicator Rick</a></th>
+                            <td>Dead</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_9.html">Agency Director</a></th>
+                            <td>Dead</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_10.html">Alan Rails</a></th>
+                            <td>Dead</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_11.html">Albert Einstein</a></th>
+                            <td>Dead</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><a href="fichas/character_12.html">Alexander</a></th>
+                            <td>Dead</td>
+                            <td>Human</td>
+                            <td>Male</td>
+                            <td>1</td>
+                        </tr>
+                    </tbody>
 
+                    <!-- Fila de resumen: totales, media y máximo de la columna numérica -->
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="4">Media de episodios por personaje</th>
+                            <td>19,4 episodios</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" colspan="4">Máximo (Rick Sanchez y Morty Smith)</th>
+                            <td>51 episodios</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </figure>
+        </main>
+        
         <!-- Pie de página -->
         <footer>
             <p>Datos e imágenes de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>.</p>

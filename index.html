@@ -8,7 +8,9 @@
     </head>
     <body>
         <!-- Enlace para saltar la cabecera con el teclado -->
-        <a href="#" class="btn-subir">↑</a>
+        <a class="enlace-salto" href="#contenido">Saltar al contenido</a>
+        <!-- Botón para volver al principio de la página -->
+        <a href="#" class="btn-subir" aria-label="Volver arriba">↑</a>
 
         <!-- Cabecera y navegación principal -->
         <header>
@@ -25,7 +27,7 @@
                 </ul>
             </nav>
             <label class="switch-tema" title="Cambiar tema claro/oscuro">
-                <input type="checkbox" id="toggle-tema">
+                <input type="checkbox" id="toggle-tema" aria-label="Cambiar entre tema claro y oscuro">
                 <span class="deslizador"></span>
             </label>
         </header>
@@ -34,8 +36,8 @@
         <main id="contenido">
             <h1>Rick y Morty: personajes de la serie</h1>
             <p>Este sitio reúne doce personajes de la serie de animación Rick y Morty: puedes recorrer su catálogo, abrir la ficha de cada uno y comparar sus datos en una tabla. También puedes proponer un personaje nuevo.</p>
-            <p>Todos los datos proceden de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>. En <a href="sobre-los-datos.html">Sobre los datos</a> se explica cómo se han obtenido y cómo se han transformado en esta página.</p>
-
+            <p>Todos los datos proceden de <a href="https://rickandmortyapi.com/">The Rick and Morty API</a>.
+                En <a href="sobre-los-datos.html">Sobre los datos</a> se explica cómo se han obtenido y cómo se han transformado en esta página.</p>
             <section>
                 <h2>Personajes destacados</h2>
                 <ul class="listas-personajes">
@@ -64,10 +66,14 @@
             </section>
 
             <!-- Vídeo -->
-             <section>
+            <section>
                 <h2>Vídeo musical de Rick y Morty</h2>
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/I1188GO4p1E?si=UPvNUXfq3kXrtqSY" title="Vídeo musical de Rick y Morty publicado por Adult Swim" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                <p>Video musical de Rick y Morty publicado por el canal de Adult Swim. Si no se reproduce, puedes <a href="https://youtu.be/I1188GO4p1E?si=y_JzaAo_JkX7U5db">verlo en YouTube</a>.</p>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/I1188GO4p1E?si=UPvNUXfq3kXrtqSY"
+                    title="Vídeo musical de Rick y Morty publicado por Adult Swim"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p>Vídeo musical de Rick y Morty publicado por el canal de Adult Swim. Si no se reproduce, puedes
+                    <a href="https://youtu.be/I1188GO4p1E?si=y_JzaAo_JkX7U5db">verlo en YouTube</a>.</p>
             </section>
         </main>
 

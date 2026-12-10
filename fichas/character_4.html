@@ -8,24 +8,27 @@
     </head>
     <body>
         <!-- Enlace para saltar la cabecera con el teclado -->
-            <a href="#" class="btn-subir">↑</a>
+        <a class="enlace-salto" href="#contenido">Saltar al contenido</a>
+        <!-- Botón para volver al principio de la página -->
+        <a href="#" class="btn-subir" aria-label="Volver arriba">↑</a>
 
         <!-- Cabecera y navegación principal -->
         <header>
             <a href="../index.html">
-                <img src="../assets/img/rickymorty.png" alt="Logotipo de Rick y Morty: ir a la portada" width="150" height="150">
+                <img src="../assets/img/rickymorty.png" alt="Logotipo de Rick y Morty: ir a la portada" width="150"
+                    height="150">
             </a>
             <nav aria-label="Principal">
                 <ul>
-                        <li><a href="../index.html">Inicio</a></li>
-                        <li><a href="../catalogo.html">Catálogo</a></li>
-                        <li><a href="../comparativa.html">Comparativa</a></li>
-                        <li><a href="../sobre-los-datos.html">Sobre los datos</a></li>
-                        <li><a href="../propuesta.html">Proponer un personaje</a></li>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../catalogo.html">Catálogo</a></li>
+                    <li><a href="../comparativa.html">Comparativa</a></li>
+                    <li><a href="../sobre-los-datos.html">Sobre los datos</a></li>
+                    <li><a href="../propuesta.html">Proponer un personaje</a></li>
                 </ul>
             </nav>
             <label class="switch-tema" title="Cambiar tema claro/oscuro">
-                <input type="checkbox" id="toggle-tema">
+                <input type="checkbox" id="toggle-tema" aria-label="Cambiar entre tema claro y oscuro">
                 <span class="deslizador"></span>
             </label>
         </header>

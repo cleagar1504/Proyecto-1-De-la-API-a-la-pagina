@@ -16,7 +16,7 @@ body {
     text-decoration: none;
     border-radius: 50%;
     font-size: 22px;
-    
+
     /* Centrar el símbolo */
     display: flex;
     align-items: center;
@@ -39,6 +39,18 @@ header ul {
     display: flex;
     justify-content: space-around;
     flex-wrap: wrap;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+pre {
+    overflow-x: auto;
 }
 .listas-personajes {
     list-style: none;
@@ -86,7 +98,8 @@ footer {
     border-top: 1px solid black;
     padding-top: 15px;
     margin-top: 21px;
-}:root {
+}
+:root {
     color-scheme: light;
     --fondo: #ffffff;
     --fondo-secundario: #f4f4f4;
@@ -178,8 +191,29 @@ body {
     color: var(--texto);
     transition: background-color 0.3s, color 0.3s;
 }
-pre, table th {
+.enlace-salto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateY(-100%);
+    padding: 0.5rem 1rem;
     background-color: var(--fondo-secundario);
+    color: var(--enlace);
+    z-index: 10;
+}
+.enlace-salto:focus {
+    transform: translateY(0);
+}
+.switch-tema input:focus-visible+.deslizador {
+    outline: 3px solid var(--enlace);
+    outline-offset: 2px;
+}
+pre, tbody th, tfoot th {
+    background-color: var(--fondo-secundario);
+}
+.comparativa {
+    margin: 0;
+    overflow-x: auto;
 }
 table, th, td, fieldset {
     border-color: var(--borde);

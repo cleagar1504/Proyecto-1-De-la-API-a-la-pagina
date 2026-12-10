@@ -8,7 +8,9 @@
     </head>
     <body>
         <!-- Enlace para saltar la cabecera con el teclado -->
-        <a href="#" class="btn-subir">↑</a>
+        <a class="enlace-salto" href="#contenido">Saltar al contenido</a>
+        <!-- Botón para volver al principio de la página -->
+        <a href="#" class="btn-subir" aria-label="Volver arriba">↑</a>
 
         <!-- Cabecera y navegación principal -->
         <header>
@@ -25,7 +27,7 @@
                 </ul>
             </nav>
             <label class="switch-tema" title="Cambiar tema claro/oscuro">
-                <input type="checkbox" id="toggle-tema">
+                <input type="checkbox" id="toggle-tema" aria-label="Cambiar entre tema claro y oscuro">
                 <span class="deslizador"></span>
             </label>
         </header>
@@ -52,7 +54,8 @@
             </section>
             <section>
                 <h2>Peticiones realizadas</h2>
-                <p>Las respuestas están guardadas tal cual en la carpeta <code>datos/</code>. Los personajes forman el catálogo, los episodios y las localizaciones tienen una ficha cada uno, enlazada desde esta lista.</p>
+                <p>Las respuestas están guardadas tal cual en la carpeta <code>datos/</code>.
+                    Los personajes forman el catálogo, los episodios y las localizaciones tienen una ficha cada uno, enlazada desde esta lista.</p>
                 <h3>Personajes</h3>
                 <ul>
                     <li><code>datos/character_1.json</code>: <a href="https://rickandmortyapi.com/api/character/1">https://rickandmortyapi.com/api/character/1</a></li>
@@ -71,7 +74,10 @@
             </section>
             <section>
                 <h2>Del JSON al HTML</h2>
-                <p>Así se transforma la respuesta de la API para Abadango Cluster Princess en su ficha. Cada dato usa la etiqueta que mejor describe su significado: el nombre es el título, la imagen forma una unidad con su pie, los datos «nombre: valor» son una lista de descripción y la fecha de alta es una fecha que entienden las máquinas.</p>
+                <p>Así se transforma la respuesta de la API para Abadango Cluster Princess en su ficha.
+                    Cada dato usa la etiqueta que mejor describe su significado: el nombre es el título,
+                    la imagen forma una unidad con su pie, los datos «nombre: valor» son una lista de descripción
+                    y la fecha de alta es una fecha que entienden las máquinas.</p>
                 <h3>JSON de la API (<code>datos/character_6.json</code>)</h3>
                 <pre><code>{
     "id": 6,
