@@ -190,6 +190,53 @@ header nav a[aria-current="page"] {
     text-decoration: underline;
 }
 
+/* Interruptor de tema */
+.switch-tema {
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+    width: 56px;
+    height: 30px;
+    cursor: pointer;
+}
+.switch-tema input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.deslizador {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: var(--switch-fondo);
+    border: 1px solid var(--borde);
+    border-radius: 30px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+.deslizador::before {
+    content: var(--icono);
+    position: absolute;
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background-color: var(--switch-circulo);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    box-shadow: 0 1px 3px gray;
+    transform: translateX(var(--posicion-circulo));
+    transition: transform 0.3s ease, background-color 0.3s;
+}
+.switch-tema input:focus-visible + .deslizador {
+    outline: 3px solid var(--enlace);
+    outline-offset: 2px;
+}
+
 iframe {
     width: 100%;
     height: auto;
