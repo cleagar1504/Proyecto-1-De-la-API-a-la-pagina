@@ -254,6 +254,18 @@ dd {
     margin: 0;
     overflow-wrap: anywhere;
 }
+figure {
+    margin: 0 0 var(--espacio-m);
+}
+figure img {
+    display: block;
+    border-radius: 8px;
+}
+figcaption {
+    margin-top: var(--espacio-xs);
+    font-size: 0.875rem;
+    color: var(--texto-suave);
+}
 
 iframe {
     width: 100%;
