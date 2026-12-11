@@ -181,3 +181,24 @@ Elegí la tercera: la tabla va dentro de un `<figure class="comparativa">` con `
 - **Automático:** con `@media (prefers-color-scheme: dark)` se cambian los valores de las variables de color según el tema del sistema. La propiedad `color-scheme` hace que también los controles nativos del navegador se vean en el tema correcto.
 - **Interruptor:** en la cabecera hay un interruptor que invierte el tema del sistema. Está hecho solo con HTML y CSS (una casilla oculta y el selector `:has(#toggle-tema:checked)`), sin JavaScript.
 - **Limitación:** como no hay JavaScript, el interruptor no recuerda la elección al cambiar de página, cada página arranca con el tema del sistema.
+
+## 9) Accesibilidad
+
+Medidas aplicadas:
+
+- Idioma `lang="es"` en todas las páginas, un único `<h1>` y encabezados sin saltar niveles.
+- El **enlace «Saltar al contenido»** es lo primero de cada página. Está fuera de la pantalla y aparece al recibir el foco con la tecla Tab.
+- Todo se puede recorrer con el teclado. El foco se ve en los enlaces, botones, campos, y en el interruptor, cuya casilla está oculta, con una regla propia.
+- La **página actual** del menú lleva `aria-current="page"` y se ve en negrita y subrayada, así que no depende solo del color.
+- **Contrastes** suficientes en los dos modos.
+- **Imágenes** con texto alternativo y con ancho y alto declarados. El botón de volver arriba y el interruptor de tema tienen nombre accesible.
+- **Formulario:** todos los campos tienen su etiqueta, los obligatorios se marcan con asterisco y se explica al principio, y los campos cambian de borde cuando son válidos o inválidos.
+- **Tabla:** con `<caption>` y cabeceras con `scope`.
+
+Resultado de pasar el análisis de accesibilidad de Lighthouse por tres páginas del sitio publicado:
+
+| Página | Puntuación de accesibilidad | Problemas que salieron | Qué hice |
+| --- | --- | --- | --- |
+| `index.html` | [RELLENAR: número] | [RELLENAR: problemas o «ninguno»] | [RELLENAR: qué corregí o «nada que corregir»] |
+| `comparativa.html` | [RELLENAR: número] | [RELLENAR: problemas o «ninguno»] | [RELLENAR: qué corregí o «nada que corregir»] |
+| `propuesta.html` | [RELLENAR: número] | [RELLENAR: problemas o «ninguno»] | [RELLENAR: qué corregí o «nada que corregir»] |
