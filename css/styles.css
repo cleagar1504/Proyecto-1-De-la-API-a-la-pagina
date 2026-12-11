@@ -363,8 +363,9 @@ button:hover {
     border-color: var(--acento-hover);
 }
 
+/* Pie de página */
 footer {
-    border-top: 1px solid black;
+    border-top: 1px solid var(--borde);
     padding-top: 15px;
     margin-top: 21px;
 }
