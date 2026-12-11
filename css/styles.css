@@ -343,29 +343,42 @@ code, pre {
     font-family: var(--fuente-codigo);
 }
 
-
-table {
-    border-collapse: collapse;
-    text-align: left;
+/* Formulario */
+form {
+    max-width: 640px;
 }
-th, td {
-    padding: 12px 15px;
-    border: 1px solid black;
+fieldset {
+    min-width: 0;
+    margin: 0 0 var(--espacio-m);
+    padding: var(--espacio-m);
+    border: 1px solid var(--borde);
 }
-thead th {
-    background-color: brown;
-    color: white;
+legend {
+    padding: 0 var(--espacio-s);
+    font-weight: bold;
 }
 fieldset fieldset {
     border: none;
     padding: 0;
-    margin: 16px 0;
+    margin: 16px 0 0;
 }
 fieldset fieldset legend {
-    float: left;
     padding: 0;
-    margin-right: 8px;
+    margin-bottom: var(--espacio-xs);
 }
+form p {
+    margin: 0 0 var(--espacio-m);
+}
+form label {
+    display: block;
+    font-weight: bold;
+}
+fieldset fieldset label {
+    display: inline-block;
+    margin-right: var(--espacio-m);
+    font-weight: normal;
+}
+
 footer {
     border-top: 1px solid black;
     padding-top: 15px;
