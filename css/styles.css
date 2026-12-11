@@ -300,6 +300,28 @@ figcaption {
     border-collapse: collapse;
     text-align: left;
 }
+caption {
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    text-align: left;
+}
+th, td {
+    padding: 12px 15px;
+    border: 1px solid var(--borde);
+}
+thead th {
+    background-color: var(--cabecera-tabla);
+    color: white;
+}
+tbody th, tfoot th {
+    background-color: var(--fondo-secundario);
+}
+tbody tr:hover td {
+    background-color: var(--resalte);
+}
+tfoot th, tfoot td {
+    font-weight: bold;
+}
 
 iframe {
     width: 100%;
