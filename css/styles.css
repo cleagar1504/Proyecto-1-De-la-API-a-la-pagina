@@ -149,10 +149,20 @@ img {
     background-color: var(--acento-hover);
 }
 
-
+/* Cabecera y menú */
 header {
+    display: flex;
     flex-direction: column;
+    align-items: center;
     gap: var(--espacio-m);
+    margin-bottom: var(--espacio-l);
+    padding-bottom: var(--espacio-m);
+    border-bottom: 1px solid var(--borde);
+}
+header img {
+    display: block;
+    width: 100px;
+    height: auto;
 }
 header nav {
     width: 100%;
@@ -162,9 +172,24 @@ header ul {
     padding: 0;
     margin: 0;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     flex-wrap: wrap;
+    gap: var(--espacio-s);
 }
+header nav a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+}
+header nav a:hover {
+    text-decoration: underline;
+    background-color: var(--fondo-secundario);
+}
+header nav a[aria-current="page"] {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
 iframe {
     width: 100%;
     height: auto;
@@ -180,22 +205,6 @@ pre {
     display: grid;
     gap: var(--espacio-m);
     grid-template-columns: 1fr;
-}
-@media (min-width: 600px) {
-    .listas-personajes {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-@media (min-width: 960px) {
-    .listas-personajes {
-        grid-template-columns: repeat(4, 1fr);
-    }
-    header {
-        flex-direction: row;
-    }
-    header nav {
-        width: 60%;
-    }
 }
 dl {
     line-height: 1.8;
