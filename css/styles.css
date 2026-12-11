@@ -88,14 +88,31 @@
 *, *::before, *::after {
     box-sizing: border-box;
 }
-
 body {
-    font-family: sans-serif;
-    line-height: 1.5;
-    margin: 0;
-    padding: 1rem;
-    color: black;
+    font-family: var(--fuente);
+    line-height: 1.6;
+    margin: 0 auto;
+    padding: var(--espacio-m);
+    max-width: 1200px;
+    color: var(--texto);
+    background-color: var(--fondo);
+    transition: background-color 0.3s, color 0.3s;
 }
+a {
+    color: var(--enlace);
+}
+a:hover {
+    text-decoration-thickness: 3px;
+}
+:focus-visible {
+    outline: 3px solid var(--enlace);
+    outline-offset: 2px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 .btn-subir {
     position: fixed;
     bottom: 1rem;
@@ -127,10 +144,6 @@ header ul {
     display: flex;
     justify-content: space-around;
     flex-wrap: wrap;
-}
-img {
-    max-width: 100%;
-    height: auto;
 }
 iframe {
     width: 100%;
