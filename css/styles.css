@@ -348,6 +348,20 @@ input:not([type="checkbox"]):not([type="radio"]), select {
     border: 2px solid var(--borde-campo);
     border-radius: 4px;
 }
+button {
+    padding: 12px 24px;
+    font: inherit;
+    font-weight: bold;
+    color: var(--sobre-acento);
+    background-color: var(--acento);
+    border: 2px solid var(--acento);
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: var(--acento-hover);
+    border-color: var(--acento-hover);
+}
 
 footer {
     border-top: 1px solid black;
