@@ -392,3 +392,21 @@ footer {
         margin-bottom: 0;
     }
 }
+
+/* A partir de 960px */
+@media (min-width: 960px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    header img {
+        width: 120px;
+    }
+    header nav {
+        flex: 1;
+        width: auto;
+    }
+    .listas-personajes {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
