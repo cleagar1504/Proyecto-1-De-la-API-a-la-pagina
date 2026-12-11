@@ -323,14 +323,27 @@ tfoot th, tfoot td {
     font-weight: bold;
 }
 
+/* Vídeo y código */
 iframe {
+    display: block;
     width: 100%;
+    max-width: 640px;
     height: auto;
     aspect-ratio: 16 / 9;
+    border: 0;
 }
 pre {
     overflow-x: auto;
+    padding: var(--espacio-m);
+    font-size: 0.875rem;
+    background-color: var(--fondo-secundario);
+    border: 1px solid var(--borde);
 }
+code, pre {
+    font-family: var(--fuente-codigo);
+}
+
+
 table {
     border-collapse: collapse;
     text-align: left;
