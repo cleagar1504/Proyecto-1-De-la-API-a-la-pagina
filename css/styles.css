@@ -1,3 +1,40 @@
+/* Variables */
+:root {
+    color-scheme: light;
+
+    /* Tipografías */
+    --fuente: system-ui, sans-serif;
+    --fuente-codigo: monospace;
+
+    /* Espaciados */
+    --espacio-xs: 0.25rem;
+    --espacio-s: 0.5rem;
+    --espacio-m: 1rem;
+    --espacio-l: 2rem;
+
+    /* Colores */
+    --fondo: white;
+    --fondo-secundario: whitesmoke;
+    --texto: black;
+    --texto-suave: dimgray;
+    --borde: silver;
+    --borde-campo: gray;
+    --enlace: mediumblue;
+    --acento: darkgreen;
+    --acento-hover: green;
+    --sobre-acento: white;
+    --resalte: aliceblue;
+    --cabecera-tabla: brown;
+    --error: firebrick;
+    --correcto: green;
+
+    /* Interruptor de tema */
+    --switch-fondo: lightgray;
+    --switch-circulo: white;
+    --icono: "☀️";
+    --posicion-circulo: 0px;
+}
+
 body {
     font-family: sans-serif;
     line-height: 1.5;
@@ -23,14 +60,11 @@ body {
     justify-content: center;
 }
 header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid black;
-    padding-bottom: 15px;
+    flex-direction: column;
+    gap: var(--espacio-m);
 }
 header nav {
-    width: 60%;
+    width: 100%;
 }
 header ul {
     list-style: none;
@@ -56,9 +90,25 @@ pre {
     list-style: none;
     padding: 0;
     margin: 0;
-    display: flex;
-    justify-content: space-around;
-    flex-wrap: wrap;
+    display: grid;
+    gap: var(--espacio-m);
+    grid-template-columns: 1fr;
+}
+@media (min-width: 600px) {
+    .listas-personajes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (min-width: 960px) {
+    .listas-personajes {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    header {
+        flex-direction: row;
+    }
+    header nav {
+        width: 60%;
+    }
 }
 dl {
     line-height: 1.8;
@@ -98,56 +148,6 @@ footer {
     border-top: 1px solid black;
     padding-top: 15px;
     margin-top: 21px;
-}
-:root {
-    color-scheme: light;
-    --fondo: #ffffff;
-    --fondo-secundario: #f4f4f4;
-    --texto: #1a1a1a;
-    --borde: #cccccc;
-    --enlace: #0066cc;
-    --switch-fondo: #e2e8f0;
-    --switch-circulo: #ffffff;
-    --icono: "☀️";
-    --posicion-circulo: 0px;
-}
-:root:has(#toggle-tema:checked) {
-    color-scheme: dark;
-    --fondo: #121212;
-    --fondo-secundario: #1e1e1e;
-    --texto: #e4e4e4;
-    --borde: #333333;
-    --enlace: #66b2ff;
-    --switch-fondo: #334155;
-    --switch-circulo: #0f172a;
-    --icono: "🌙";
-    --posicion-circulo: 26px;
-}
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-        --fondo: #121212;
-        --fondo-secundario: #1e1e1e;
-        --texto: #e4e4e4;
-        --borde: #333333;
-        --enlace: #66b2ff;
-        --switch-fondo: #334155;
-        --switch-circulo: #0f172a;
-        --icono: "🌙";
-        --posicion-circulo: 26px;
-    }
-    :root:has(#toggle-tema:checked) {
-        color-scheme: light;
-        --fondo: #ffffff;
-        --fondo-secundario: #f4f4f4;
-        --texto: #1a1a1a;
-        --borde: #cccccc;
-        --enlace: #0066cc;
-        --switch-fondo: #e2e8f0;
-        --switch-circulo: #ffffff;
-        --icono: "☀️";
-        --posicion-circulo: 0px;
-    }
 }
 .switch-tema {
     position: relative;
