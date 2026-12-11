@@ -113,14 +113,29 @@ img {
     height: auto;
 }
 
+/* Enlace para saltar al contenido y botón de volver arriba */
+.enlace-salto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    padding: 0.5rem 1rem;
+    background-color: var(--fondo-secundario);
+    color: var(--enlace);
+    transform: translateY(-100%);
+}
+.enlace-salto:focus {
+    transform: translateY(0);
+}
 .btn-subir {
     position: fixed;
     bottom: 1rem;
     right: 1rem;
+    z-index: 5;
     width: 45px;
     height: 45px;
-    background-color: #111;
-    color: #fff;
+    background-color: var(--acento);
+    color: var(--sobre-acento);
     text-decoration: none;
     border-radius: 50%;
     font-size: 22px;
@@ -130,6 +145,11 @@ img {
     align-items: center;
     justify-content: center;
 }
+.btn-subir:hover {
+    background-color: var(--acento-hover);
+}
+
+
 header {
     flex-direction: column;
     gap: var(--espacio-m);
