@@ -4,7 +4,6 @@
 
     /* Tipografías */
     --fuente: system-ui, sans-serif;
-    --fuente-codigo: monospace;
 
     /* Espaciados */
     --espacio-xs: 0.25rem;
@@ -16,14 +15,12 @@
     --fondo: white;
     --fondo-secundario: whitesmoke;
     --texto: black;
-    --texto-suave: dimgray;
     --borde: silver;
     --borde-campo: gray;
     --enlace: mediumblue;
     --acento: darkgreen;
     --acento-hover: green;
     --sobre-acento: white;
-    --resalte: aliceblue;
     --cabecera-tabla: brown;
     --error: firebrick;
     --correcto: green;
@@ -42,14 +39,12 @@
         --fondo: black;
         --fondo-secundario: darkslategray;
         --texto: whitesmoke;
-        --texto-suave: lightgray;
         --borde: dimgray;
         --borde-campo: darkgray;
         --enlace: lightskyblue;
         --acento: lightgreen;
         --acento-hover: palegreen;
         --sobre-acento: black;
-        --resalte: midnightblue;
         --cabecera-tabla: maroon;
         --error: lightcoral;
         --correcto: lightgreen;
@@ -66,14 +61,12 @@
         --fondo: black;
         --fondo-secundario: darkslategray;
         --texto: whitesmoke;
-        --texto-suave: lightgray;
         --borde: dimgray;
         --borde-campo: darkgray;
         --enlace: lightskyblue;
         --acento: lightgreen;
         --acento-hover: palegreen;
         --sobre-acento: black;
-        --resalte: midnightblue;
         --cabecera-tabla: maroon;
         --error: lightcoral;
         --correcto: lightgreen;
@@ -177,6 +170,9 @@ header nav a {
     padding: 0.5rem 1rem;
     text-decoration: none;
 }
+header nav a:hover {
+    text-decoration: underline;
+}
 header nav a[aria-current="page"] {
     font-weight: bold;
     text-decoration: underline;
@@ -269,6 +265,9 @@ figure img {
     border: 1px solid var(--borde);
     border-radius: 8px;
 }
+.listas-personajes li:hover {
+    border-color: var(--acento);
+}
 .listas-personajes img {
     display: block;
     margin: 0 auto var(--espacio-s);
@@ -348,6 +347,13 @@ input:not([type="checkbox"]):not([type="radio"]), select {
     border: 2px solid var(--borde-campo);
     border-radius: 4px;
 }
+/* Estados del formulario: solo se marcan cuando la persona ya ha escrito */
+input:user-invalid, select:user-invalid {
+    border-color: var(--error);
+}
+input:user-valid, select:user-valid {
+    border-color: var(--correcto);
+}
 button {
     padding: 12px 24px;
     font: inherit;
@@ -373,7 +379,7 @@ footer {
 /* A partir de 600px */
 @media (min-width: 600px) {
     body {
-        padding: var(--espacio-grande);
+        padding: var(--espacio-l);
     }
     .listas-personajes {
         grid-template-columns: repeat(2, 1fr);
@@ -381,7 +387,7 @@ footer {
     main > article:has(> figure) {
         display: grid;
         grid-template-columns: 300px 1fr;
-        column-gap: var(--espacio-grande);
+        column-gap: var(--espacio-l);
         align-items: start;
     }
     main > article:has(> figure) > h1 {
