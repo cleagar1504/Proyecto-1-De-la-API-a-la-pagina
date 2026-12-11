@@ -69,7 +69,7 @@ La colección principal del sitio son los **personajes** (/api/character). Los *
 - `sobre-los-datos.html`: la API, su mantenimiento, licencia y atribución, las peticiones realizadas y un fragmento real de JSON junto al HTML en que se convierte.
 - `propuesta.html`: formulario para proponer un personaje nuevo, con campos agrupados, obligatorios marcados con asterisco y validación del navegador. No se envía a ningún servidor.
 
-En todas las páginas hay un enlace inicial para saltar al contenido, la misma cabecera, navegación y pie.
+En todas las páginas hay un enlace inicial para saltar al contenido, la misma cabecera con su navegación y un interruptor de tema claro y oscuro, y el mismo pie.
 
 ## 4) Decisiones de marcado
 
@@ -79,7 +79,7 @@ En todas las páginas hay un enlace inicial para saltar al contenido, la misma c
 4. **Catálogo: lista de `<article>` agrupada en `<section>`.** Cada personaje podría publicarse por separado y seguiría teniendo sentido, por eso es un `<article>` con su `<h3>`. Dudé con una tabla como la del JSON, pero un catálogo con imagen y enlace se entiende mejor como lista de elementos. Los agrupo por estado.
 5. **Formulario: radios y desplegable.** El estado tiene tres opciones cortas y conviene verlas todas a la vez. El género tiene cuatro valores en la API y ocupa menos como `<select>`. Los `value` coinciden con los del JSON y el texto visible está en español.
 
-## 5) Validación (HTML5, validator.w3.org)
+## 5) Validación del HTML
 
 Resultado de pasar cada página por el validador del W3C:
 
@@ -93,3 +93,65 @@ Resultado de pasar cada página por el validador del W3C:
 | fichas/character_1.html … character_12.html | 0 | 0 |
 | fichas/episode_1.html y fichas/episode_2.html | 0 | 0 |
 | fichas/location_1.html y fichas/location_2.html | 0 | 0 |
+
+## 6) Diseño visual (CSS)
+
+Todo el diseño está en un único fichero, `css/styles.css`, enlazado desde las 21 páginas. No hay estilos escritos dentro del HTML. El fichero está dividido en bloques con un comentario cada uno: variables, modo oscuro, base, enlace de salto y botón de volver arriba, cabecera y menú, interruptor de tema, contenido, tarjetas, tabla comparativa, vídeo y código, formulario, pie de página y puntos de ruptura.
+
+### Paleta
+
+Todos los colores están en variables dentro de `:root` y usan nombres de colores CSS. El modo oscuro no vuelve a escribir ningún estilo: solo cambia el valor de las mismas variables.
+
+| Variable | Modo claro | Modo oscuro | Para qué sirve |
+| --- | --- | --- | --- |
+| `--fondo` | `white` | `black` | Fondo de la página y de los campos del formulario |
+| `--fondo-secundario` | `whitesmoke` | `darkslategray` | Fondo de las tarjetas y del enlace de salto |
+| `--texto` | `black` | `whitesmoke` | Color del texto |
+| `--borde` | `silver` | `dimgray` | Bordes de tarjetas, tablas, grupos del formulario y cabecera |
+| `--borde-campo` | `gray` | `darkgray` | Borde de los campos del formulario |
+| `--enlace` | `mediumblue` | `lightskyblue` | Enlaces y anillo de foco del interruptor |
+| `--acento` | `darkgreen` | `lightgreen` | Botones, botón de volver arriba y borde de la tarjeta al pasar el ratón |
+| `--acento-hover` | `green` | `palegreen` | Botones al pasar el ratón |
+| `--sobre-acento` | `white` | `black` | Texto sobre el color de acento |
+| `--cabecera-tabla` | `brown` | `maroon` | Fondo de la cabecera de la tabla (con texto `white`) |
+| `--error` | `firebrick` | `lightcoral` | Borde de un campo mal rellenado |
+| `--correcto` | `green` | `lightgreen` | Borde de un campo bien rellenado |
+| `--switch-fondo` | `lightgray` | `dimgray` | Fondo del interruptor de tema |
+| `--switch-circulo` | `white` | `black` | Círculo del interruptor de tema |
+
+Los contrastes (calculados con la fórmula de las pautas de accesibilidad WCAG) cumplen el mínimo de 4,5:1 para texto y de 3:1 para bordes y componentes en los dos modos:
+
+| Pareja de colores | Modo claro | Modo oscuro |
+| --- | --- | --- |
+| Texto sobre el fondo | 21,0 | 19,3 |
+| Texto sobre el fondo secundario (tarjetas) | 19,3 | 8,2 |
+| Enlaces sobre el fondo | 11,2 | 12,2 |
+| Enlaces sobre el fondo secundario | 10,2 | 5,2 |
+| Texto del botón sobre el color de acento | 7,4 | 14,8 |
+| Texto blanco sobre la cabecera de la tabla | 7,1 | 10,9 |
+| Borde de los campos sobre el fondo | 3,9 | 8,9 |
+| Color de error sobre el fondo | 6,7 | 8,1 |
+| Color de campo correcto sobre el fondo | 5,1 | 14,8 |
+
+### Tipografías
+
+- **Familia:** `--fuente: system-ui, sans-serif`. Uso la letra del sistema del dispositivo: no hay que descargar nada, se ve nativa y es muy legible. Para el código (`pre` y `code`) dejo la letra monoespaciada que trae el navegador.
+- **Jerarquía:** los títulos `h1`, `h2` y `h3` mantienen la escala de tamaños del navegador, que ya los distingue claramente. Además van en negrita los pares «nombre: valor» (`dt`), las etiquetas del formulario y las cabeceras de la tabla.
+- **Lectura cómoda:** interlineado de 1,6 en todo el cuerpo y párrafos de un máximo de 65 caracteres de ancho.
+
+### Espaciados
+
+Hay cuatro tamaños en variables, medidos en `rem` (1 rem equivale a 16 px en los navegadores por defecto):
+
+| Variable | Valor | Equivale a |
+| --- | --- | --- |
+| `--espacio-xs` | `0.25rem` | 4 px |
+| `--espacio-s` | `0.5rem` | 8 px |
+| `--espacio-m` | `1rem` | 16 px |
+| `--espacio-l` | `2rem` | 32 px |
+
+Algunos ajustes finos (relleno de las celdas, de los campos o del pie) están en `px` directamente porque no se repiten.
+
+### Nombres de clases
+
+Casi todo se estiliza por etiqueta (`header`, `nav`, `dl`, `table`, `fieldset`…), porque el HTML ya es semántico y no hacen falta más clases. Las clases que existen son pocas y nombran un componente: `enlace-salto`, `btn-subir`, `switch-tema` y `deslizador` (interruptor de tema), `listas-personajes` (las tarjetas) y `comparativa` (el contenedor de la tabla).
