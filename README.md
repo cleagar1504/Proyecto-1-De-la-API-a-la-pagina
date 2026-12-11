@@ -23,7 +23,7 @@ La colección principal del sitio son los **personajes** (/api/character). Los *
  
 | Campo del JSON | Tipo | Qué es para el lector |
 | --- | --- | --- |
-| `id` | número | Identificador interno de la API. El lector no lo necesita y no se muestra; solo sirve para nombrar el fichero de la ficha. |
+| `id` | número | Identificador interno de la API. El lector no lo necesita y no se muestra, solo sirve para nombrar el fichero de la ficha. |
 | `name` | texto | El título de la ficha (`h1`), el título de cada elemento del catálogo, el texto del enlace a su ficha y la cabecera de fila en la comparativa. |
 | `status` | texto de lista cerrada (`Alive`, `Dead`, `unknown`) | Dato clave que se lee como «Estado: Alive». Sirve para agrupar el catálogo y es una columna de la comparativa. En el formulario son botones de radio. |
 | `species` | texto | La categoría del personaje (Human, Alien…). Dato clave en catálogo, ficha y comparativa. |
@@ -33,7 +33,7 @@ La colección principal del sitio son los **personajes** (/api/character). Los *
 | `origin.url` | URL (a veces vacía) | Dirección de la localización en la API. No se muestra: apunta fuera del sitio. |
 | `location.name` | texto | La última ubicación conocida: «Última ubicación conocida: Citadel of Ricks». |
 | `location.url` | URL | Igual que `origin.url`: no se muestra. |
-| `image` | URL de una imagen JPEG | La imagen principal del personaje. La he descargado a `assets/img/` y la muestro con texto alternativo y dimensiones; en la ficha va con su pie. |
+| `image` | URL de una imagen JPEG | La imagen principal del personaje. La he descargado a `assets/img/` y la muestro con texto alternativo y dimensiones, en la ficha va con su pie. |
 | `episode[]` | lista de URLs | Cada URL es un episodio en el que aparece. Al lector le importa cuántos son: «Aparece en: 51 episodios». Es la columna numérica de la comparativa. |
 | `url` | URL | La dirección del personaje en la API, es decir, la fuente del dato. Se enlaza al final de la ficha. |
 | `created` | fecha y hora (ISO 8601) | Cuándo se añadió el registro a la API (no cuándo «nació» el personaje). Se marca con `<time datetime>`. |
@@ -45,7 +45,7 @@ La colección principal del sitio son los **personajes** (/api/character). Los *
 | `name` | texto | El título del episodio. |
 | `air_date` | texto con fecha en inglés (`December 2, 2013`) | La fecha de emisión. Al no venir en formato ISO, escribo yo su valor para máquinas en `datetime`. |
 | `episode` | texto (código `S01E01`) | La temporada y el número del episodio, que se leen como «Código: S01E01». |
-| `characters[]` | lista de URLs | Los personajes que aparecen; para el lector es el número de personajes del episodio. |
+| `characters[]` | lista de URLs | Los personajes que aparecen, para el lector es el número de personajes del episodio. |
 | `id`, `url`, `created` | número, URL, fecha y hora | Igual que en el personaje: identificador, fuente y fecha de alta en la API. |
  
 ### Localización (`/api/location/{id}`)
@@ -55,7 +55,7 @@ La colección principal del sitio son los **personajes** (/api/character). Los *
 | `name` | texto | El nombre del lugar (Earth (C-137), Abadango…). |
 | `type` | texto | El tipo de lugar (Planet, Cluster…): «Tipo: Planet». |
 | `dimension` | texto | La dimensión a la que pertenece: «Dimensión: Dimension C-137». Puede valer `unknown`. |
-| `residents[]` | lista de URLs | Los personajes que viven allí; para el lector es el número de residentes. |
+| `residents[]` | lista de URLs | Los personajes que viven allí, para el lector es el número de residentes. |
 | `id`, `url`, `created` | número, URL, fecha y hora | Igual que en el personaje: identificador, fuente y fecha de alta en la API. |
 
 ## 3) Qué hay en cada página
@@ -175,3 +175,9 @@ Diseñé primero para el móvil (360 px) y fui ampliando con `@media (min-width)
 La tabla tiene cinco columnas y no cabe en 360 px.
 Valoré tres opciones: encoger el texto, convertir cada fila en una tarjeta con CSS y dejar que la tabla se desplace por dentro de su caja.
 Elegí la tercera: la tabla va dentro de un `<figure class="comparativa">` con `overflow-x: auto`, y la tabla tiene un ancho mínimo de 34 rem. Así se desplaza **solo la tabla**, no toda la página. El contenedor lleva `tabindex="0"` y `aria-label` para poder desplazarlo con el teclado y que los lectores de pantalla lo anuncien.
+
+## 8) Modo oscuro
+
+- **Automático:** con `@media (prefers-color-scheme: dark)` se cambian los valores de las variables de color según el tema del sistema. La propiedad `color-scheme` hace que también los controles nativos del navegador se vean en el tema correcto.
+- **Interruptor:** en la cabecera hay un interruptor que invierte el tema del sistema. Está hecho solo con HTML y CSS (una casilla oculta y el selector `:has(#toggle-tema:checked)`), sin JavaScript.
+- **Limitación:** como no hay JavaScript, el interruptor no recuerda la elección al cambiar de página, cada página arranca con el tema del sistema.
