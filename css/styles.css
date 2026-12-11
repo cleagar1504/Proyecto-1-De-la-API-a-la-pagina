@@ -288,6 +288,19 @@ figcaption {
     border-radius: 8px;
 }
 
+/* Tabla comparativa */
+.comparativa {
+    margin: var(--espacio-m) 0;
+    overflow-x: auto;
+    border: 1px solid var(--borde);
+}
+.comparativa table {
+    width: 100%;
+    min-width: 34rem;
+    border-collapse: collapse;
+    text-align: left;
+}
+
 iframe {
     width: 100%;
     height: auto;
