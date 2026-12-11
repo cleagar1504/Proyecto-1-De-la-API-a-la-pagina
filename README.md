@@ -265,3 +265,9 @@ Portada en escritorio (1200 px):
     <p class="figura-pie">Imagen de Rick Sanchez proporcionada por The Rick and Morty API.</p>
 </div>
 ```
+
+**Qué se gana con la forma actual:**
+
+- La relación entre la imagen y su pie la expresa la propia etiqueta, no un nombre de clase que cada autor elige distinto. Los lectores de pantalla y los buscadores la entienden sin necesidad de CSS.
+- El código es más corto y no depende de reglas de estilo para tener sentido.
+- No hay que cuidar la sintaxis estricta de XML, y aun así el validador del W3C comprueba que está bien escrito.
