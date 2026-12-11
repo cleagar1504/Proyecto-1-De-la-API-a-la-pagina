@@ -1,5 +1,7 @@
 # Proyecto 1. De la API a la página
 
+El sitio está publicado con GitHub Pages en: https://github.com/cleagar1504/Proyecto-1-De-la-API-a-la-pagina.git
+
 ## 1) API a utilizar
 
 - He elegido una API de [**Rick and Morty**](https://rickandmortyapi.com/), la cual se encuentra en la categoría **Games & Comics** del repositorio Public APIs proporcionado en este proyecto.
@@ -202,3 +204,64 @@ Resultado de pasar el análisis de accesibilidad de Lighthouse por tres páginas
 | `index.html` | [RELLENAR: número] | [RELLENAR: problemas o «ninguno»] | [RELLENAR: qué corregí o «nada que corregir»] |
 | `comparativa.html` | [RELLENAR: número] | [RELLENAR: problemas o «ninguno»] | [RELLENAR: qué corregí o «nada que corregir»] |
 | `propuesta.html` | [RELLENAR: número] | [RELLENAR: problemas o «ninguno»] | [RELLENAR: qué corregí o «nada que corregir»] |
+
+## 10) Validación del CSS
+
+Resultado de pasar `css/styles.css` por el validador del W3C: 
+RELLENAR: número de errores y de avisos. Si el validador marca `:has()`, `:user-valid`, `:user-invalid` o `aspect-ratio`, escribe aquí que son selectores y propiedades recientes que el validador todavía no reconoce y que los navegadores actuales sí soportan.
+
+## 11) Publicación
+
+El sitio está publicado con GitHub Pages en: https://github.com/cleagar1504/Proyecto-1-De-la-API-a-la-pagina.git
+
+## 12) Capturas
+
+Portada en móvil (360 px):
+
+![Portada en móvil con tema claro](./assets/media/movil-claro.png)
+![Portada en móvil con tema oscuro](./assets/media/movil-oscuro.png)
+
+Portada en escritorio (1200 px):
+
+![Portada en escritorio con tema claro](./assets/media/escritorio-claro.png)
+![Portada en escritorio con tema oscuro](./assets/media/escritorio-oscuro.png)
+
+## 13) Cierre
+
+### Lenguajes y estándares
+
+| Lenguaje | Dónde está en el repositorio | Estándar o versión | Quién lo mantiene |
+| --- | --- | --- | --- |
+| HTML | Todas las páginas `.html` | HTML Living Standard: es un estándar vivo, sin número de versión. Se indica con `<!DOCTYPE html>`, HTML5. | WHATWG |
+| CSS | `css/styles.css` | No tiene una versión única: está dividido en módulos y el W3C publica periódicamente un CSS Snapshot con los módulos estables | CSS Working Group del W3C |
+| JSON | Carpeta `datos/` y las respuestas de la API | ECMA-404 y RFC 8259 | Ecma International y el IETF |
+| Markdown | `README.md` | CommonMark 0.31.2 como especificación base. GitHub lo muestra con su variante GitHub Flavored Markdown (GFM), basada en CommonMark | La comunidad de CommonMark (John MacFarlane) y GitHub, para GFM |
+
+### HTML de antes y de ahora
+
+**La decisión:** en las fichas, la imagen del personaje y su pie. Hoy se escribe así:
+
+```html
+<figure>
+    <img src="../assets/img/rick-sanchez.jpeg" alt="Retrato de Rick Sanchez" width="300" height="300">
+    <figcaption>Imagen de Rick Sanchez proporcionada por The Rick and Morty API.</figcaption>
+</figure>
+```
+
+**En HTML 4.01** no existen `<figure>` ni `<figcaption>`. Se habría resuelto con una caja genérica y clases inventadas por quien programa:
+
+```html
+<div class="figura">
+    <img src="rick-sanchez.jpeg" alt="Retrato de Rick Sanchez" width="300" height="300">
+    <p class="figura-pie">Imagen de Rick Sanchez proporcionada por The Rick and Morty API.</p>
+</div>
+```
+
+**En XHTML 1.0 Strict** sería lo mismo, pero escrito como XML: con su declaración `DOCTYPE` y `xmlns`, todas las etiquetas y atributos en minúscula, los valores entre comillas y las etiquetas vacías cerradas (`<img ... />`):
+
+```html
+<div class="figura">
+    <img src="rick-sanchez.jpeg" alt="Retrato de Rick Sanchez" width="300" height="300" />
+    <p class="figura-pie">Imagen de Rick Sanchez proporcionada por The Rick and Morty API.</p>
+</div>
+```
