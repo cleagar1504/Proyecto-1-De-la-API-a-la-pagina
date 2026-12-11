@@ -267,6 +267,27 @@ figcaption {
     color: var(--texto-suave);
 }
 
+/* Tarjetas */
+.listas-personajes {
+    list-style: none;
+    padding: 0;
+    margin: var(--espacio-m) 0 var(--espacio-l);
+    display: grid;
+    gap: var(--espacio-m);
+    grid-template-columns: 1fr;
+}
+.listas-personajes li {
+    padding: var(--espacio-m);
+    background-color: var(--fondo-secundario);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+}
+.listas-personajes img {
+    display: block;
+    margin: 0 auto var(--espacio-s);
+    border-radius: 8px;
+}
+
 iframe {
     width: 100%;
     height: auto;
@@ -274,14 +295,6 @@ iframe {
 }
 pre {
     overflow-x: auto;
-}
-.listas-personajes {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: grid;
-    gap: var(--espacio-m);
-    grid-template-columns: 1fr;
 }
 table {
     border-collapse: collapse;
