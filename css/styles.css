@@ -104,10 +104,6 @@ a {
 a:hover {
     text-decoration-thickness: 3px;
 }
-:focus-visible {
-    outline: 3px solid var(--enlace);
-    outline-offset: 2px;
-}
 img {
     max-width: 100%;
     height: auto;
@@ -180,10 +176,6 @@ header nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
     text-decoration: none;
-}
-header nav a:hover {
-    text-decoration: underline;
-    background-color: var(--fondo-secundario);
 }
 header nav a[aria-current="page"] {
     font-weight: bold;
@@ -261,11 +253,6 @@ figure img {
     display: block;
     border-radius: 8px;
 }
-figcaption {
-    margin-top: var(--espacio-xs);
-    font-size: 0.875rem;
-    color: var(--texto-suave);
-}
 
 /* Tarjetas */
 .listas-personajes {
@@ -300,11 +287,6 @@ figcaption {
     border-collapse: collapse;
     text-align: left;
 }
-caption {
-    padding: 0.5rem 1rem;
-    font-weight: bold;
-    text-align: left;
-}
 th, td {
     padding: 12px 15px;
     border: 1px solid var(--borde);
@@ -312,15 +294,6 @@ th, td {
 thead th {
     background-color: var(--cabecera-tabla);
     color: white;
-}
-tbody th, tfoot th {
-    background-color: var(--fondo-secundario);
-}
-tbody tr:hover td {
-    background-color: var(--resalte);
-}
-tfoot th, tfoot td {
-    font-weight: bold;
 }
 
 /* Vídeo y código */
@@ -334,13 +307,6 @@ iframe {
 }
 pre {
     overflow-x: auto;
-    padding: var(--espacio-m);
-    font-size: 0.875rem;
-    background-color: var(--fondo-secundario);
-    border: 1px solid var(--borde);
-}
-code, pre {
-    font-family: var(--fuente-codigo);
 }
 
 /* Formulario */
@@ -353,18 +319,10 @@ fieldset {
     padding: var(--espacio-m);
     border: 1px solid var(--borde);
 }
-legend {
-    padding: 0 var(--espacio-s);
-    font-weight: bold;
-}
 fieldset fieldset {
     border: none;
     padding: 0;
     margin: 16px 0 0;
-}
-fieldset fieldset legend {
-    padding: 0;
-    margin-bottom: var(--espacio-xs);
 }
 form p {
     margin: 0 0 var(--espacio-m);
@@ -377,6 +335,18 @@ fieldset fieldset label {
     display: inline-block;
     margin-right: var(--espacio-m);
     font-weight: normal;
+}
+input:not([type="checkbox"]):not([type="radio"]), select {
+    display: block;
+    width: 100%;
+    margin-top: var(--espacio-xs);
+    padding: 10px 12px;
+    font: inherit;
+    font-weight: normal;
+    color: var(--texto);
+    background-color: var(--fondo);
+    border: 2px solid var(--borde-campo);
+    border-radius: 4px;
 }
 
 footer {
