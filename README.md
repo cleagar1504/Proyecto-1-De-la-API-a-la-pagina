@@ -150,8 +150,28 @@ Hay cuatro tamaños en variables, medidos en `rem` (1 rem equivale a 16 px en lo
 | `--espacio-m` | `1rem` | 16 px |
 | `--espacio-l` | `2rem` | 32 px |
 
-Algunos ajustes finos (relleno de las celdas, de los campos o del pie) están en `px` directamente porque no se repiten.
+Algunos ajustes están en `px` directamente porque no se repiten.
 
 ### Nombres de clases
 
-Casi todo se estiliza por etiqueta (`header`, `nav`, `dl`, `table`, `fieldset`…), porque el HTML ya es semántico y no hacen falta más clases. Las clases que existen son pocas y nombran un componente: `enlace-salto`, `btn-subir`, `switch-tema` y `deslizador` (interruptor de tema), `listas-personajes` (las tarjetas) y `comparativa` (el contenedor de la tabla).
+Casi todo se estiliza por etiqueta, porque el HTML ya es semántico y no hacen falta más clases. Las clases que existen son pocas y nombran un componente: `enlace-salto`, `btn-subir`, `switch-tema` y `deslizador` (interruptor de tema), `listas-personajes` (las tarjetas) y `comparativa` (el contenedor de la tabla).
+
+## 7) Diseño adaptable
+
+Diseñé primero para el móvil (360 px) y fui ampliando con `@media (min-width)` en dos puntos de ruptura:
+
+| Ancho | Qué cambia |
+| --- | --- |
+| Menos de 600 px | Una columna de tarjetas. Cabecera en columna. En las fichas, la imagen va encima de los datos. |
+| Desde 600 px | Más margen en la página, tarjetas en 2 columnas y ficha en 2 columnas, imagen a un lado y los datos al otro. |
+| Desde 960 px | Cabecera en una sola fila, logotipo a la izquierda y menú a su lado, y tarjetas en 3 columnas. |
+
+- **Imágenes:** `max-width: 100%` y `height: auto`, para que nunca se salgan ni se deformen. El vídeo ocupa el ancho disponible con `aspect-ratio: 16 / 9` y un máximo de 640 px.
+- **Código:** los bloques `pre` se desplazan por dentro con `overflow-x: auto`, sin ensanchar la página.
+- **`box-sizing: border-box`** en todo, para que el relleno y el borde no sumen ancho a los campos del formulario.
+
+### La tabla comparativa en móvil
+
+La tabla tiene cinco columnas y no cabe en 360 px.
+Valoré tres opciones: encoger el texto, convertir cada fila en una tarjeta con CSS y dejar que la tabla se desplace por dentro de su caja.
+Elegí la tercera: la tabla va dentro de un `<figure class="comparativa">` con `overflow-x: auto`, y la tabla tiene un ancho mínimo de 34 rem. Así se desplaza **solo la tabla**, no toda la página. El contenedor lleva `tabindex="0"` y `aria-label` para poder desplazarlo con el teclado y que los lectores de pantalla lo anuncien.
